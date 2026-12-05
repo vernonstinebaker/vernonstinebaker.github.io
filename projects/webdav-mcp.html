@@ -28,6 +28,10 @@
 <figure class="figure figure-card"><img src="../assets/webdav-mcp-card.svg" alt="webdav-mcp"/></figure>
 <section class="panel"><h2>Purpose</h2><p style="margin:0;color:var(--muted)">Exposes eight WebDAV operations as MCP tools over JSON-RPC 2.0 stdio. Static Zig binary with a public GitHub home.</p></section>
 <section class="panel"><h2>Key features</h2><ul><li>list/read/write/delete/mkdir/move/copy/stat tools</li><li>Cross-compile macOS/Linux/Windows (~100–160 KB ReleaseSmall)</li><li>Native Zig HTTP (no curl child process)</li></ul></section>
+<section class="panel"><h2>Depends on</h2>
+<p style="margin:0 0 .7rem;color:var(--muted)">Requires a reachable WebDAV server, configured with a base URL at launch. This project is the MCP adapter only.</p>
+<p style="margin:0;color:var(--muted)">It can be used as an MCP tool by agents such as <a href="./nullclaw.html">NullClaw</a>.</p>
+</section>
 
 <section class="panel"><h2>Status &amp; role</h2>
 <p style="margin:0 0 .75rem;color:var(--muted)">Public GitHub. Activity 2026-05-30.</p>

@@ -28,6 +28,9 @@
 <figure class="figure"><div class="figure-placeholder">UI screenshot placeholder<br/>Drop a capture into <code>assets/</code> for SparkESP32-rust</div><figcaption>Screenshot forthcoming — safe/fake config capture preferred.</figcaption></figure>
 <section class="panel"><h2>Purpose</h2><p style="margin:0;color:var(--muted)">Rust redevelopment of twidtwid/SparkESP32: status display and power light for NVIDIA DGX Spark. Phase 0 complete (compat freeze, CI lanes, ESP32-C6 + safe Rust LVGL 9 firmware cross-link). Native agent/CLI/firmware integration and HIL still in progress.</p></section>
 <section class="panel"><h2>Key features</h2><ul><li>ESP32-C6 AMOLED firmware path (LVGL 9, safe Rust)</li><li>Native DGX Spark agent/CLI planned</li><li>Feasibility/size report in docs/FEASIBILITY.md</li></ul></section>
+<section class="panel"><h2>Used by</h2>
+<p style="margin:0;color:var(--muted)"><a href="./telemetry-dashboard.html">TelemetryDashboard</a> can attach to this project’s Spark-side agent as an optional source, over Bonjour or by hostname. It uses the same read-only <code>/stat</code> protocol as the Swift <code>telemetry-agent</code> that ships with TelemetryDashboard.</p>
+</section>
 
 <section class="panel"><h2>Status &amp; role</h2>
 <dl class="kv">

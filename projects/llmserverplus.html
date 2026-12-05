@@ -28,6 +28,9 @@
 <figure class="figure"><div class="figure-placeholder">UI screenshot placeholder<br/>Drop a capture into <code>assets/</code> for LLMServerPlus</div><figcaption>Screenshot forthcoming — safe/fake config capture preferred.</figcaption></figure>
 <section class="panel"><h2>Purpose</h2><p style="margin:0;color:var(--muted)">LLMServerPlus focuses on local MLX model serving on Apple Silicon (OpenAI-/Anthropic-/Gemini-compatible APIs) and remote provider proxying through one local interface, plus MCP stdio and Streamable HTTP. Ships as llmserverplus CLI/server and LLMServerPlusUI.app.</p></section>
 <section class="panel"><h2>Key features</h2><ul><li>Local MLX serving from a configurable models directory</li><li>OpenAI / Anthropic / Gemini-compatible HTTP endpoints</li><li>Remote proxy to cloud or OpenAI-compatible providers</li><li>MCP stdio + Streamable HTTP with menu-bar tool disclosure</li><li>Multiple concurrent server instances on different ports</li></ul></section>
+<section class="panel"><h2>Used by</h2>
+<p style="margin:0;color:var(--muted)">The menu bar UI ships in this project. The native iOS/iPadOS management client is <a href="./llmservercontrol.html">LLMServerControl</a>. <a href="./llmchat.html">LLMChat</a> and <a href="./pichat.html">PiChat</a> can also use it as a local model endpoint (default port 5801).</p>
+</section>
 
 <section class="panel"><h2>Status &amp; role</h2>
 <dl class="kv">

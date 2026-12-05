@@ -28,6 +28,9 @@
 <figure class="figure"><div class="figure-placeholder">UI screenshot placeholder<br/>Drop a capture into <code>assets/</code> for WebhookMux</div><figcaption>Screenshot forthcoming — safe/fake config capture preferred.</figcaption></figure>
 <section class="panel"><h2>Purpose</h2><p style="margin:0;color:var(--muted)">Small macOS app that listens locally for one webhook and fans it out to several destinations. GUI configures; launchd listener runs always-on. Keychain-backed secret aliases.</p></section>
 <section class="panel"><h2>Key features</h2><ul><li>User-domain launchd listener; GUI is configuration-only</li><li>Immediate 202 + concurrent fan-out</li><li>Keychain {{secret:alias}} substitutions</li></ul></section>
+<section class="panel"><h2>Architecture</h2>
+<p style="margin:0;color:var(--muted)">Self-contained on the Mac: a user-domain launchd listener plus a SwiftUI configuration app. No hosted service or account is required.</p>
+</section>
 
 <section class="panel"><h2>Status &amp; role</h2>
 <dl class="kv">

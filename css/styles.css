@@ -145,3 +145,6 @@ a{color:var(--accent-2);text-decoration-thickness:1px;text-underline-offset:3px}
 .filters button[data-tag="DGX Spark"]{--tag-color:#8bc34a}
 .filters button[data-tag]{display:inline-flex;align-items:center;gap:.4rem}
 .filters button[data-tag] .lang-dot{margin-right:0}
+
+.panel a{color:var(--accent);text-underline-offset:2px}
+.panel a:hover{color:var(--text)}

@@ -28,6 +28,13 @@
 <figure class="figure"><div class="figure-placeholder">UI screenshot placeholder<br/>Drop a capture into <code>assets/</code> for TelemetryDashboard</div><figcaption>Screenshot forthcoming — safe/fake config capture preferred.</figcaption></figure>
 <section class="panel"><h2>Purpose</h2><p style="margin:0;color:var(--muted)">The front end is a SwiftUI dashboard on iOS, iPadOS, and macOS, plus widgets. A separate Swift <code>telemetry-agent</code> samples a Mac and serves a read-only <code>/stat</code> API. The dashboard can also discover Spark-compatible hosts over Bonjour (<code>_sparkesp32._tcp</code>) or by hostname and show their stats. The Spark-side agent lives in the companion <a href="./sparkesp32-rust.html">SparkESP32</a> Rust project and speaks the same HTTP protocol; Telemetry does not embed that backend.</p></section>
 <section class="panel"><h2>Key features</h2><ul><li>Read-only SwiftUI dashboards and widgets on iOS, iPadOS, and macOS</li><li>Swift telemetry-agent for Mac CPU, memory, GPU, temperature, and power</li><li>Optional Spark-compatible hosts over Bonjour or hostname</li></ul></section>
+<section class="panel"><h2>Agent options</h2>
+<p style="margin:0 0 .7rem;color:var(--muted)">The dashboards are views only. They attach to a read-only <code>/stat</code> agent — you can use either or both:</p>
+<ul>
+<li><strong>telemetry-agent</strong> (this project) — a Swift agent you run on a Mac. It samples CPU, memory, GPU, temperature, and power, and serves <code>GET /stat</code>. On a trusted LAN it can advertise over Bonjour (<code>_sparkesp32._tcp</code>). Across routers or overlay networks, add the agent in Settings by hostname. A first launch can seed a local loopback agent. There is no cloud relay.</li>
+<li><strong>Spark-compatible hosts</strong> (optional) — the native agent in <a href="./sparkesp32-rust.html">SparkESP32</a> speaks the same HTTP protocol, so a DGX Spark can appear as another source card when it is reachable.</li>
+</ul>
+</section>
 
 <section class="panel"><h2>Status &amp; role</h2>
 <p style="margin:0 0 .75rem;color:var(--muted)">Activity 2026-11-28.</p>
