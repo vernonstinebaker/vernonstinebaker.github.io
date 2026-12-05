@@ -1,83 +1,117 @@
-<!doctype html>
-<html lang="en">
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="description" content="Vernon Stinebaker portfolio — agent infra, MCP servers, apps, and open-source contributions."/>
+<title>Vernon Stinebaker — Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"/><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&amp;family=IBM+Plex+Mono:wght@400;500&amp;family=Source+Sans+3:wght@400;600&amp;display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="./css/styles.css"/>
+</head><body><a class="skip" href="#main">Skip to content</a>
+<header class="site-header"><div class="wrap"><div class="nav">
+<a class="brand" href="./index.html"><span class="brand-mark" aria-hidden="true"></span><span class="brand-text">Vernon Stinebaker</span></a>
+<nav class="nav-links" aria-label="Primary">
+<a href="./index.html#infra">Infra</a><a href="./index.html#mcp">MCP</a><a href="./index.html#fleet">Fleet</a>
+<a href="./index.html#apps">Apps</a><a href="./index.html#contrib">Contrib</a>
+<a href="./profile.html">Profile</a>
+<a href="https://github.com/vernonstinebaker" rel="noopener">GitHub</a><a href="https://x.com/vernons" rel="noopener">X</a>
+</nav></div></div></header>
 
-<head>
-    <meta charset="utf-8">
-    <meta name="description" content="">
-    <link rel="shortcut icon" type="image/png" href="favicon.png">
-    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.1.2/dist/tailwind.min.css" rel="stylesheet">
-    <link rel="stylesheet" type="text/css" href="style.css">
-    <link href="https://fonts.googleapis.com/css?family=Lato:100,300,400,700,900&amp;subset=latin,latin-ext"
-        rel="stylesheet" type="text/css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
-    <title>Home</title>
-</head>
-
-<body class="bg-gray-900 text-white">
-    <!-- Main container -->
-    <div class="container mx-auto p-4">
-        <!-- Profile bloc -->
-        <div class="bg-blue-900 p-4 rounded-lg shadow-lg">
-            <div class="relative text-center">
-                <img src="img/headshot.jpg" class="mx-auto mb-4 mt-4 w-4/5 rounded-lg" />
-                <div
-                    class="bg-gray-500 opacity-90 p-4 absolute bottom-4 left-1/2 transform -translate-x-1/2 rounded-lg">
-                    <h3 class="text-xl font-bold mb-2">
-                        VERNON STINEBAKER
-                    </h3>
-                    <p class="text-xs">
-                        Agile Coaches Alliance Accredited Coach (ACA-AC)<br>
-                        ValueMatch Certified Coach (VCC) <br>
-                        Professional Certified Coach (PCC) <br>
-                        
-                    </p>
-                </div>
-            </div>
-            <div class="bg-white mx-auto mb-8 mt-4 w-4/5 rounded-lg">
-                <p class="text-center text-lg px-6 py-6 text-blue-900">
-                    Hi. I'm Vernon Stinebaker. I'm a Professional Certified Coach (PCC), Agile Scrum Alliance Certified Agile
-                    Coach - Certified Team Coach (CTC), and Certified Scrum Trainer (CST).
-                    <br><br>
-                    I live in China splitting my time between Hangzhou and Shanghai.
-                    My interests include mentoring/coaching, agility, product development, software development, individual and
-                    organizational transformation, and China.
-                    <br><br>
-                    My <b>WHY</b> is to help individuals and organizations aspire to their full potential.
-                    <br><br>
-                    If you’d like to get in touch, feel free to say hello through any of the social links below.
-                </p>
-                <h3 class="text-xl font-bold text-blue-900 text-center mt-4">
-                    Education
-                </h3>
-                <p class="text-blue-900 text-center text-lg mt-4">
-                    Aspen University<br>
-                    Whittier College
-                </p>
-
-                <div class="flex justify-center space-x-10 mt-4 py-6 text-blue-800">
-                    <a href="https://www.linkedin.com/in/vernonstinebaker/">
-                        <i class="fab fa-linkedin text-2xl"></i>
-                    </a>
-                    <a href="https://c.im/@vernons">
-                        <i class="fab fa-mastodon text-2xl"></i>
-                    </a>
-                    <a href="https://twitter.com/vernons">
-                        <i class="fab fa-twitter text-2xl"></i>
-                    </a>
-                    <a href="https://www.facebook.com/vernon.stinebaker">
-                        <i class="fab fa-facebook text-2xl"></i>
-                    </a>
-                    <a href="https://github.com/vernonstinebaker">
-                        <i class="fab fa-github text-2xl"></i>
-                    </a>
-                    <a href="http://gitlab.com/vernons">
-                        <i class="fab fa-gitlab text-orange-500 text-2xl"></i>
-                    </a>
-                </div>
-            </div>
-        </div>
-    </div>
-    <!-- Main container END -->
-    <script src="https://kit.fontawesome.com/your-fontawesome-kit.js"></script>
-</body>
-</html>
+<main id="main"><section class="hero wrap">
+<h1>Local source of truth, open where it helps.</h1>
+<p class="hero-lead">Hi. I&#x27;m Vernon Stinebaker. I&#x27;m having fun playing with AI and technology.</p>
+</section>
+<div class="wrap"><div class="filters" id="tag-filters" hidden></div></div>
+<section class="section wrap" id="infra"><h2>Agent &amp; LLM infra</h2><p class="section-sub">Local model serving, chat clients, and control surfaces.</p><div class="grid"><a class="card" href="./projects/llmserverplus.html" style="--card-accent:#e8a054">
+<div class="card-top"><span class="badge ">Personal</span></div>
+<h3>LLMServerPlus</h3><p>Local MLX LLM server and remote-provider proxy for macOS — CLI + menu bar UI, MCP included.</p>
+<div class="card-meta"><span class="chip" data-tag="Swift"><span class="lang-dot" aria-hidden="true"></span>Swift</span><span class="chip">MLX</span><span class="chip" data-tag="MCP"><span class="lang-dot" aria-hidden="true"></span>MCP</span><span class="chip" data-tag="macOS"><span class="lang-dot" aria-hidden="true"></span>macOS</span></div></a><a class="card" href="./projects/llmchat.html" style="--card-accent:#8ab4f8">
+<div class="card-top"><span class="badge ">Personal</span></div>
+<h3>LLMChat</h3><p>iOS + Mac SwiftUI chat client with LLMChatKit — streaming, tools, MCP.</p>
+<div class="card-meta"><span class="chip" data-tag="Swift"><span class="lang-dot" aria-hidden="true"></span>Swift</span><span class="chip" data-tag="SwiftUI"><span class="lang-dot" aria-hidden="true"></span>SwiftUI</span><span class="chip" data-tag="MCP"><span class="lang-dot" aria-hidden="true"></span>MCP</span></div></a><a class="card" href="./projects/pichat.html" style="--card-accent:#67e8f9">
+<div class="card-top"><span class="badge ">Personal</span></div>
+<h3>PiChat</h3><p>Local-first SwiftUI chat with Pi-style agentic coding tools.</p>
+<div class="card-meta"><span class="chip" data-tag="Swift"><span class="lang-dot" aria-hidden="true"></span>Swift</span><span class="chip" data-tag="SwiftUI"><span class="lang-dot" aria-hidden="true"></span>SwiftUI</span><span class="chip">local LLM</span></div></a><a class="card" href="./projects/llmservercontrol.html" style="--card-accent:#f0a36a">
+<div class="card-top"><span class="badge ">Personal</span></div>
+<h3>LLMServerControl</h3><p>Native iOS/iPadOS app for managing and monitoring LLMServerPlus.</p>
+<div class="card-meta"><span class="chip" data-tag="Swift"><span class="lang-dot" aria-hidden="true"></span>Swift</span><span class="chip" data-tag="SwiftUI"><span class="lang-dot" aria-hidden="true"></span>SwiftUI</span><span class="chip" data-tag="iOS"><span class="lang-dot" aria-hidden="true"></span>iOS</span></div></a></div></section><section class="section wrap" id="mcp"><h2>MCP servers</h2><p class="section-sub">WebDAV, Vikunja, web tools, memory, and on-device Health MCP.</p><div class="grid"><a class="card" href="./projects/webdav-mcp.html" style="--card-accent:#7dd3c0">
+<div class="card-top"><span class="badge ">Personal</span></div>
+<h3>webdav-mcp</h3><p>Zero-dependency WebDAV MCP server — static Zig binary, no Node or Python.</p>
+<div class="card-meta"><span class="chip" data-tag="Zig"><span class="lang-dot" aria-hidden="true"></span>Zig</span><span class="chip" data-tag="MCP"><span class="lang-dot" aria-hidden="true"></span>MCP</span><span class="chip">WebDAV</span><span class="chip">★ 3</span></div></a><a class="card" href="./projects/vikunja-mcp.html" style="--card-accent:#c4b5fd">
+<div class="card-top"><span class="badge ">Personal</span></div>
+<h3>vikunja-mcp</h3><p>Zig MCP server for Vikunja — projects, tasks, labels, teams, webhooks, sharing.</p>
+<div class="card-meta"><span class="chip" data-tag="Zig"><span class="lang-dot" aria-hidden="true"></span>Zig</span><span class="chip" data-tag="MCP"><span class="lang-dot" aria-hidden="true"></span>MCP</span><span class="chip">Vikunja</span></div></a><a class="card" href="./projects/web-mcp.html" style="--card-accent:#a3e635">
+<div class="card-top"><span class="badge ">Personal</span></div>
+<h3>web-mcp</h3><p>Pure-Zig stdio MCP for web search, fetch, crawl, and site mapping to Markdown.</p>
+<div class="card-meta"><span class="chip" data-tag="Zig"><span class="lang-dot" aria-hidden="true"></span>Zig</span><span class="chip" data-tag="MCP"><span class="lang-dot" aria-hidden="true"></span>MCP</span><span class="chip">web search</span></div></a><a class="card" href="./projects/mempalace.html" style="--card-accent:#f0a36a">
+<div class="card-top"><span class="badge ">Personal</span></div>
+<h3>MemPalace</h3><p>Single-binary Rust MCP semantic memory — ONNX + SQLite hybrid search, 49 tools.</p>
+<div class="card-meta"><span class="chip" data-tag="Rust"><span class="lang-dot" aria-hidden="true"></span>Rust</span><span class="chip" data-tag="MCP"><span class="lang-dot" aria-hidden="true"></span>MCP</span><span class="chip">ONNX</span><span class="chip">SQLite</span><span class="chip">★ 2</span></div></a><a class="card" href="./projects/healthdata.html" style="--card-accent:#fb7185">
+<div class="card-top"><span class="badge ">Personal</span></div>
+<h3>HealthData</h3><p>Apple Health on-device: iPhone HealthKit reader + Mac encrypted replica with MCP.</p>
+<div class="card-meta"><span class="chip" data-tag="Swift"><span class="lang-dot" aria-hidden="true"></span>Swift</span><span class="chip">HealthKit</span><span class="chip" data-tag="MCP"><span class="lang-dot" aria-hidden="true"></span>MCP</span><span class="chip" data-tag="macOS"><span class="lang-dot" aria-hidden="true"></span>macOS</span></div></a></div></section><section class="section wrap" id="fleet"><h2>Fleet &amp; ops</h2><p class="section-sub">Webhook fan-out and telemetry views.</p><div class="grid"><a class="card" href="./projects/webhookmux.html" style="--card-accent:#3dbdb0">
+<div class="card-top"><span class="badge ">Personal</span></div>
+<h3>WebhookMux</h3><p>macOS webhook fan-out — launchd listener, Keychain secrets, Ping-friendly routes.</p>
+<div class="card-meta"><span class="chip" data-tag="Swift"><span class="lang-dot" aria-hidden="true"></span>Swift</span><span class="chip" data-tag="SwiftUI"><span class="lang-dot" aria-hidden="true"></span>SwiftUI</span><span class="chip">launchd</span><span class="chip">Keychain</span></div></a><a class="card" href="./projects/telemetry-dashboard.html" style="--card-accent:#67e8f9">
+<div class="card-top"><span class="badge ">Personal</span></div>
+<h3>TelemetryDashboard</h3><p>Read-only iOS, iPadOS, and macOS dashboards plus widgets, a Swift telemetry-agent, and optional Spark-compatible hosts over Bonjour or hostname.</p>
+<div class="card-meta"><span class="chip" data-tag="Swift"><span class="lang-dot" aria-hidden="true"></span>Swift</span><span class="chip" data-tag="SwiftUI"><span class="lang-dot" aria-hidden="true"></span>SwiftUI</span><span class="chip" data-tag="iOS"><span class="lang-dot" aria-hidden="true"></span>iOS</span><span class="chip" data-tag="macOS"><span class="lang-dot" aria-hidden="true"></span>macOS</span><span class="chip">telemetry</span></div></a></div></section><section class="section wrap" id="apps"><h2>Apps</h2><p class="section-sub">Apple clients, FDD, habits, SparkESP32, and more.</p><div class="grid"><a class="card" href="./projects/nullclawui.html" style="--card-accent:#8ab4f8">
+<div class="card-top"><span class="badge ">Personal</span></div>
+<h3>NullClawUI</h3><p>Native iOS/iPadOS/macOS A2A chat client for NullClaw gateways.</p>
+<div class="card-meta"><span class="chip" data-tag="Swift"><span class="lang-dot" aria-hidden="true"></span>Swift</span><span class="chip" data-tag="SwiftUI"><span class="lang-dot" aria-hidden="true"></span>SwiftUI</span><span class="chip">A2A</span><span class="chip">SSE</span><span class="chip">★ 2</span></div></a><a class="card" href="./projects/reflect.html" style="--card-accent:#a3e635">
+<div class="card-top"><span class="badge ">Personal</span></div>
+<h3>Reflect</h3><p>Swift/SwiftUI recreation of reflect-open — local-first Markdown notes.</p>
+<div class="card-meta"><span class="chip" data-tag="Swift"><span class="lang-dot" aria-hidden="true"></span>Swift</span><span class="chip" data-tag="SwiftUI"><span class="lang-dot" aria-hidden="true"></span>SwiftUI</span><span class="chip">SQLite FTS5</span><span class="chip">notes</span></div></a><a class="card" href="./projects/unifiedscanner.html" style="--card-accent:#67e8f9">
+<div class="card-top"><span class="badge ">Personal</span></div>
+<h3>UnifiedScanner</h3><p>SwiftUI network discovery — Bonjour, ping, ARP, port/HTTP fingerprints.</p>
+<div class="card-meta"><span class="chip" data-tag="Swift"><span class="lang-dot" aria-hidden="true"></span>Swift</span><span class="chip" data-tag="SwiftUI"><span class="lang-dot" aria-hidden="true"></span>SwiftUI</span><span class="chip">Bonjour</span><span class="chip">networking</span></div></a><a class="card" href="./projects/fdd-tools.html" style="--card-accent:#fdba74">
+<div class="card-top"><span class="badge ">Personal</span></div>
+<h3>FDD Tools</h3><p>Java/JavaFX Feature-Driven Development desktop app.</p>
+<div class="card-meta"><span class="chip" data-tag="Java"><span class="lang-dot" aria-hidden="true"></span>Java</span><span class="chip">JavaFX</span><span class="chip">Maven</span><span class="chip">FDD</span><span class="chip">★ 1</span></div></a><a class="card" href="./projects/features.html" style="--card-accent:#e8a054">
+<div class="card-top"><span class="badge ">Personal</span></div>
+<h3>Features</h3><p>Document-based SwiftUI FDD app: program/project tree and parking-lot charts (.features documents).</p>
+<div class="card-meta"><span class="chip" data-tag="Swift"><span class="lang-dot" aria-hidden="true"></span>Swift</span><span class="chip" data-tag="SwiftUI"><span class="lang-dot" aria-hidden="true"></span>SwiftUI</span><span class="chip">FDD</span><span class="chip">documents</span></div></a><a class="card" href="./projects/zerocontrol.html" style="--card-accent:#f0a36a">
+<div class="card-top"><span class="badge ">Personal</span></div>
+<h3>ZeroControl</h3><p>iOS/macOS ACP client for ZeroClaw — chat, dashboard, management (NullClawUI counterpart).</p>
+<div class="card-meta"><span class="chip" data-tag="Swift"><span class="lang-dot" aria-hidden="true"></span>Swift</span><span class="chip" data-tag="SwiftUI"><span class="lang-dot" aria-hidden="true"></span>SwiftUI</span><span class="chip">ACP</span><span class="chip">ZeroClaw</span></div></a><a class="card" href="./projects/par.html" style="--card-accent:#c4b5fd">
+<div class="card-top"><span class="badge-row"><span class="badge">Personal</span><span class="badge private">Private</span></span></div>
+<h3>PAR</h3><p>Plan, Act, Reflect — minimalist iOS companion app.</p>
+<div class="card-meta"><span class="chip" data-tag="Swift"><span class="lang-dot" aria-hidden="true"></span>Swift</span><span class="chip" data-tag="SwiftUI"><span class="lang-dot" aria-hidden="true"></span>SwiftUI</span><span class="chip">SPM</span></div></a><a class="card" href="./projects/habitplus.html" style="--card-accent:#fb7185">
+<div class="card-top"><span class="badge ">Personal</span></div>
+<h3>HabitPlus</h3><p>Habit tracker — once/multi-per-day habits, streaks, calendar and yearly overview.</p>
+<div class="card-meta"><span class="chip" data-tag="Swift"><span class="lang-dot" aria-hidden="true"></span>Swift</span><span class="chip" data-tag="SwiftUI"><span class="lang-dot" aria-hidden="true"></span>SwiftUI</span><span class="chip">habits</span></div></a><a class="card" href="./projects/knowyour.html" style="--card-accent:#8ab4f8">
+<div class="card-top"><span class="badge ">Personal</span></div>
+<h3>KnowYour</h3><p>KnowYourTeam — multiplatform people-memory app for managers and friends.</p>
+<div class="card-meta"><span class="chip" data-tag="Swift"><span class="lang-dot" aria-hidden="true"></span>Swift</span><span class="chip" data-tag="SwiftUI"><span class="lang-dot" aria-hidden="true"></span>SwiftUI</span><span class="chip">multiplatform</span></div></a><a class="card" href="./projects/swifttouch.html" style="--card-accent:#34d399">
+<div class="card-top"><span class="badge ">Personal</span></div>
+<h3>SwiftTouch</h3><p>iOS utility to update an iCloud Drive file’s modification date — developed exclusively in Swift Playgrounds on the iPad.</p>
+<div class="card-meta"><span class="chip" data-tag="Swift"><span class="lang-dot" aria-hidden="true"></span>Swift</span><span class="chip" data-tag="SwiftUI"><span class="lang-dot" aria-hidden="true"></span>SwiftUI</span><span class="chip" data-tag="iOS"><span class="lang-dot" aria-hidden="true"></span>iOS</span><span class="chip">Playgrounds</span></div></a><a class="card" href="./projects/remoteexecute.html" style="--card-accent:#7dd3c0">
+<div class="card-top"><span class="badge ">Personal</span></div>
+<h3>RemoteExecute</h3><p>Swift SSH remote-command client for macOS/iOS — connection settings, command run, result view.</p>
+<div class="card-meta"><span class="chip" data-tag="Swift"><span class="lang-dot" aria-hidden="true"></span>Swift</span><span class="chip">SSH</span><span class="chip">NIOSSH</span></div></a><a class="card" href="./projects/iamhere.html" style="--card-accent:#a3e635">
+<div class="card-top"><span class="badge ">Personal</span></div>
+<h3>iamhere</h3><p>Desk check-in system — iOS app, Deno/Fresh web front end, and a PostgREST plus PostgreSQL back end in sibling projects.</p>
+<div class="card-meta"><span class="chip" data-tag="Swift"><span class="lang-dot" aria-hidden="true"></span>Swift</span><span class="chip" data-tag="SwiftUI"><span class="lang-dot" aria-hidden="true"></span>SwiftUI</span><span class="chip">Deno</span><span class="chip">PostgreSQL</span></div></a><a class="card" href="./projects/sparkesp32-rust.html" style="--card-accent:#f9a8d4">
+<div class="card-top"><span class="badge ">Personal</span></div>
+<h3>SparkESP32-rust</h3><p>Rust reimplementation: native DGX Spark agent plus ESP32-C6 AMOLED firmware.</p>
+<div class="card-meta"><span class="chip" data-tag="Rust"><span class="lang-dot" aria-hidden="true"></span>Rust</span><span class="chip">ESP32</span><span class="chip">LVGL</span><span class="chip" data-tag="DGX Spark"><span class="lang-dot" aria-hidden="true"></span>DGX Spark</span></div></a></div></section><section class="section wrap" id="contrib"><h2>Open-source contributions</h2><p class="section-sub">Upstream NullClaw / ZeroClaw / Osaurus / NullHub / NullBoiler.</p><div class="grid"><a class="card" href="./projects/nullclaw.html" style="--card-accent:#7dd3c0">
+<div class="card-top"><span class="badge contrib">Contribution</span></div>
+<h3>NullClaw</h3><p>Zig autonomous agent infra — MEMBER, 46 merged PRs.</p>
+<div class="card-meta"><span class="chip" data-tag="Zig"><span class="lang-dot" aria-hidden="true"></span>Zig</span><span class="chip" data-tag="MCP"><span class="lang-dot" aria-hidden="true"></span>MCP</span><span class="chip">AI agents</span><span class="chip">★ 8,248</span></div></a><a class="card" href="./projects/zeroclaw.html" style="--card-accent:#f0a36a">
+<div class="card-top"><span class="badge contrib">Contribution</span></div>
+<h3>ZeroClaw</h3><p>Rust personal AI assistant runtime — 29 merged PRs.</p>
+<div class="card-meta"><span class="chip" data-tag="Rust"><span class="lang-dot" aria-hidden="true"></span>Rust</span><span class="chip">AI agents</span><span class="chip">★ 33,680</span></div></a><a class="card" href="./projects/osaurus.html" style="--card-accent:#8ab4f8">
+<div class="card-top"><span class="badge contrib">Contribution</span></div>
+<h3>Osaurus</h3><p>macOS Swift agent harness — 16 merged PRs including Qwen3.5 two-phase prefill.</p>
+<div class="card-meta"><span class="chip" data-tag="Swift"><span class="lang-dot" aria-hidden="true"></span>Swift</span><span class="chip">MLX</span><span class="chip" data-tag="MCP"><span class="lang-dot" aria-hidden="true"></span>MCP</span><span class="chip">★ 8,248</span></div></a><a class="card" href="./projects/nullhub.html" style="--card-accent:#c4b5fd">
+<div class="card-top"><span class="badge contrib">Contribution</span></div>
+<h3>NullHub</h3><p>Null ecosystem management console — MEMBER, 34 merged PRs.</p>
+<div class="card-meta"><span class="chip" data-tag="Zig"><span class="lang-dot" aria-hidden="true"></span>Zig</span><span class="chip">NullClaw</span><span class="chip">UI</span><span class="chip">★ 1,576</span></div></a><a class="card" href="./projects/nullboiler.html" style="--card-accent:#f9a8d4">
+<div class="card-top"><span class="badge contrib">Contribution</span></div>
+<h3>NullBoiler</h3><p>Null multi-step agent workflow orchestrator — A2A / protocol PRs.</p>
+<div class="card-meta"><span class="chip" data-tag="Zig"><span class="lang-dot" aria-hidden="true"></span>Zig</span><span class="chip">orchestration</span><span class="chip">A2A</span><span class="chip">★ 168</span></div></a></div></section>
+</main>
+<footer class="site-footer"><div class="wrap footer-row"><div>
+<div>© 2026 Vernon Stinebaker</div>
+<div>Local source of truth, open where it helps.</div>
+</div><div class="footer-links"><a href="./profile.html">Profile</a><a href="https://github.com/vernonstinebaker" rel="noopener">GitHub</a><a href="https://x.com/vernons" rel="noopener">@vernons</a></div></div></footer>
+<script src="./js/filters.js" defer></script></body></html>

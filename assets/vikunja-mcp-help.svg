@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720">
+  <rect width="1200" height="720" fill="#0b0d10"/>
+  <rect x="40" y="40" width="1120" height="640" rx="16" fill="#12161c" stroke="#2a3140"/>
+  <circle cx="80" cy="78" r="8" fill="#e8a054"/><circle cx="110" cy="78" r="8" fill="#3dbdb0"/><circle cx="140" cy="78" r="8" fill="#6b7382"/>
+  <text x="180" y="84" fill="#9aa3b2" font-family="IBM Plex Mono, monospace" font-size="22">vikunja-mcp --help</text>
+  <text fill="#d5dbe7" font-family="IBM Plex Mono, monospace" font-size="22"><tspan x="80" y="120">VIKUNJA_URL environment variable not set</tspan><tspan x="80" y="148">error: MissingEnvVar</tspan></text>
+</svg>
