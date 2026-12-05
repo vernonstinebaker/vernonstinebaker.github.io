@@ -1,0 +1,43 @@
+{
+  "repos": [
+    "nullclaw/nullboiler",
+    "nullclaw/nullclaw",
+    "nullclaw/nullhub",
+    "osaurus-ai/osaurus",
+    "vernonstinebaker/FDD.Tools",
+    "vernonstinebaker/Features",
+    "vernonstinebaker/HabitPlus",
+    "vernonstinebaker/KnowYour",
+    "vernonstinebaker/LLMServerControl",
+    "vernonstinebaker/NullClawUI",
+    "vernonstinebaker/UnifiedScanner",
+    "vernonstinebaker/ZeroControl",
+    "vernonstinebaker/mempalace",
+    "vernonstinebaker/vikunja-mcp",
+    "vernonstinebaker/web-mcp",
+    "vernonstinebaker/webdav-mcp",
+    "zeroclaw-labs/zeroclaw"
+  ],
+  "contributions": {
+    "nullclaw/nullclaw": {
+      "author": "vernonstinebaker",
+      "role": "MEMBER"
+    },
+    "nullclaw/nullhub": {
+      "author": "vernonstinebaker",
+      "role": "MEMBER"
+    },
+    "nullclaw/nullboiler": {
+      "author": "vernonstinebaker",
+      "role": "MEMBER"
+    },
+    "osaurus-ai/osaurus": {
+      "author": "vernonstinebaker",
+      "role": ""
+    },
+    "zeroclaw-labs/zeroclaw": {
+      "author": "vernonstinebaker",
+      "role": ""
+    }
+  }
+}

@@ -148,3 +148,5 @@ a{color:var(--accent-2);text-decoration-thickness:1px;text-underline-offset:3px}
 
 .panel a{color:var(--accent);text-underline-offset:2px}
 .panel a:hover{color:var(--text)}
+
+.chip-stats{font-variant-numeric:tabular-nums;color:var(--muted)}
