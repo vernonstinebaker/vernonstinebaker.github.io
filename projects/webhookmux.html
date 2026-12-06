@@ -25,7 +25,11 @@
 <div class="detail-actions"><a class="btn btn-ghost" href="../index.html">← All projects</a></div>
 </article>
 <figure class="figure figure-card"><img src="../assets/webhookmux-card.svg" alt="WebhookMux"/></figure>
-<figure class="figure"><div class="figure-placeholder">UI screenshot placeholder<br/>Drop a capture into <code>assets/</code> for WebhookMux</div><figcaption>Screenshot forthcoming — safe/fake config capture preferred.</figcaption></figure>
+<div class="shot-gallery">
+<figure class="figure figure-shot"><a class="shot-link" href="../assets/webhookmux-menubar.png" target="_blank" rel="noopener"><img src="../assets/webhookmux-menubar-sm.jpg" alt="WebhookMux: menu bar" width="700" height="33"/></a><figcaption>Menu bar</figcaption></figure>
+<figure class="figure figure-shot"><a class="shot-link" href="../assets/webhookmux-settings.png" target="_blank" rel="noopener"><img src="../assets/webhookmux-settings-sm.jpg" alt="WebhookMux: routes and settings" width="720" height="570"/></a><figcaption>Routes — match inbound webhooks and fan out to destinations</figcaption></figure>
+<figure class="figure figure-shot"><a class="shot-link" href="../assets/webhookmux-about.png" target="_blank" rel="noopener"><img src="../assets/webhookmux-about-sm.jpg" alt="WebhookMux: About panel" width="284" height="170"/></a><figcaption>About</figcaption></figure>
+</div>
 <section class="panel"><h2>Purpose</h2><p style="margin:0;color:var(--muted)">Small macOS app that listens locally for one webhook and fans it out to several destinations. GUI configures; launchd listener runs always-on. Keychain-backed secret aliases.</p></section>
 <section class="panel"><h2>Key features</h2><ul><li>User-domain launchd listener; GUI is configuration-only</li><li>Immediate 202 + concurrent fan-out</li><li>Keychain {{secret:alias}} substitutions</li></ul></section>
 <section class="panel"><h2>Architecture</h2>
