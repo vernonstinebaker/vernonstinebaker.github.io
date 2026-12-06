@@ -98,13 +98,13 @@ a{color:var(--accent-2);text-decoration-thickness:1px;text-underline-offset:3px}
 @media (max-width:640px){.nav{padding-block:.75rem}.brand-text{font-size:1rem}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.card{transition:none}.card:hover{transform:none}}
 
-/* Compact, clickable UI screenshots — sized to each image's intrinsic width and
-   allowed to wrap, so mixed portrait/landscape shots sit side-by-side instead of
-   one per row. At a 1080px content column this yields 3 phone shots or 2 desktop
-   shots per row, and degrades to a single column on narrow screens. */
+/* Compact, clickable UI screenshots — each image displays at the width given by
+   its HTML width attribute (280px for phone shots, 480-560px for desktop shots)
+   and wraps side-by-side inside .shot-gallery. Do NOT set `width` here: doing so
+   overrides the width attribute and blows the thumbs up to their natural 560px. */
 .shot-gallery{display:flex;flex-wrap:wrap;gap:1rem;margin:1rem 0;align-items:flex-start}
 .figure-shot{margin:0;flex:0 1 auto;min-width:0;max-width:100%}
-.figure-shot img{display:block;width:auto;max-width:100%;height:auto;cursor:zoom-in}
+.figure-shot img{display:block;max-width:100%;height:auto;cursor:zoom-in}
 .figure-shot a{display:block;color:inherit;text-decoration:none;max-width:100%}
 .figure-shot a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 .app-icon{display:block;width:auto;height:auto;max-width:80px;max-height:80px;border-radius:18px;margin:0 0 .9rem;box-shadow:0 0 0 1px var(--line)}

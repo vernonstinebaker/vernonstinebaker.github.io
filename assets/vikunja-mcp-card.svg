@@ -15,6 +15,6 @@
   <rect x="64" y="64" width="12" height="547" fill="url(#a)"/>
   <text x="110" y="160" fill="#e8a054" font-family="IBM Plex Mono, monospace" font-size="28" letter-spacing="4">Zig MCP</text>
   <text x="110" y="280" fill="#e8e6e1" font-family="Georgia, serif" font-size="72" font-weight="600">vikunja-mcp</text>
-  <text x="110" y="360" fill="#9aa3b2" font-family="Helvetica, Arial, sans-serif" font-size="32">Vikunja tasks & projects</text>
+  <text x="110" y="360" fill="#9aa3b2" font-family="Helvetica, Arial, sans-serif" font-size="32">Vikunja tasks &amp; projects</text>
   <text x="110" y="600" fill="#6b7382" font-family="IBM Plex Mono, monospace" font-size="22">vernonstinebaker · portfolio card</text>
 </svg>
