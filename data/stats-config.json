@@ -8,6 +8,7 @@
     "vernonstinebaker/Features",
     "vernonstinebaker/HabitPlus",
     "vernonstinebaker/KnowYour",
+    "vernonstinebaker/LLMChat",
     "vernonstinebaker/LLMServerControl",
     "vernonstinebaker/NullClawUI",
     "vernonstinebaker/SwiftTouch",
