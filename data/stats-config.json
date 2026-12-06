@@ -11,6 +11,7 @@
     "vernonstinebaker/LLMChat",
     "vernonstinebaker/LLMServerControl",
     "vernonstinebaker/NullClawUI",
+    "vernonstinebaker/RemoteExecute",
     "vernonstinebaker/SwiftTouch",
     "vernonstinebaker/UnifiedScanner",
     "vernonstinebaker/ZeroControl",
