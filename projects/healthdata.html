@@ -25,7 +25,12 @@
 <div class="detail-actions"><a class="btn btn-ghost" href="../index.html">← All projects</a></div>
 </article>
 <figure class="figure figure-card"><img src="../assets/healthdata-card.svg" alt="HealthData"/></figure>
-<figure class="figure"><div class="figure-placeholder">UI screenshot placeholder<br/>Drop a capture into <code>assets/</code> for HealthData</div><figcaption>Screenshot forthcoming — safe/fake config capture preferred.</figcaption></figure>
+<div class="shot-gallery">
+<figure class="figure figure-shot"><a class="shot-link" href="../assets/healthdata-ios-dashboard.png" target="_blank" rel="noopener"><img src="../assets/healthdata-ios-dashboard-sm.jpg" alt="HealthData: empty dashboard on iPhone" width="360" height="782"/></a><figcaption>Dashboard — empty first run</figcaption></figure>
+<figure class="figure figure-shot"><a class="shot-link" href="../assets/healthdata-ios-health-detail.png" target="_blank" rel="noopener"><img src="../assets/healthdata-ios-health-detail-sm.jpg" alt="HealthData: health detail with no readings" width="360" height="782"/></a><figcaption>Health detail — no recent readings</figcaption></figure>
+<figure class="figure figure-shot"><a class="shot-link" href="../assets/healthdata-ios-settings-health-access.png" target="_blank" rel="noopener"><img src="../assets/healthdata-ios-settings-health-access-sm.jpg" alt="HealthData: settings, Health access not requested" width="360" height="782"/></a><figcaption>Settings — Health access not requested</figcaption></figure>
+<figure class="figure figure-shot"><a class="shot-link" href="../assets/healthdata-ios-sync-unpaired.png" target="_blank" rel="noopener"><img src="../assets/healthdata-ios-sync-unpaired-sm.jpg" alt="HealthData: sync, never paired" width="360" height="782"/></a><figcaption>Sync — never paired</figcaption></figure>
+</div>
 <section class="panel"><h2>Purpose</h2><p style="margin:0;color:var(--muted)">iPhone app reads HealthKit read-only and keeps only a sync cursor; Mac menu bar app stores an encrypted replica and serves MCP over HTTP for local agents.</p></section>
 <section class="panel"><h2>Key features</h2><ul><li>Read-only HealthKit sync cursor on iPhone</li><li>Encrypted Mac replica + MCP HTTP for agents</li><li>No cloud health vendor required</li></ul></section>
 <section class="panel"><h2>Architecture</h2>
