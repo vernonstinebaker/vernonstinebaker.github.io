@@ -25,7 +25,10 @@
 <div class="detail-actions"><a class="btn btn-ghost" href="../index.html">← All projects</a></div>
 </article>
 <figure class="figure figure-card"><img src="../assets/telemetry-card.svg" alt="TelemetryDashboard"/></figure>
-<figure class="figure"><div class="figure-placeholder">UI screenshot placeholder<br/>Drop a capture into <code>assets/</code> for TelemetryDashboard</div><figcaption>Screenshot forthcoming — safe/fake config capture preferred.</figcaption></figure>
+<div class="shot-gallery">
+<figure class="figure figure-shot"><a class="shot-link" href="../assets/telemetry-macos-dashboard.png" target="_blank" rel="noopener"><img src="../assets/telemetry-macos-dashboard-sm.jpg" alt="TelemetryDashboard: dashboard on macOS, no devices" width="480" height="417"/></a><figcaption>macOS — dashboard, no devices connected</figcaption></figure>
+<figure class="figure figure-shot"><a class="shot-link" href="../assets/telemetry-macos-settings.png" target="_blank" rel="noopener"><img src="../assets/telemetry-macos-settings-sm.jpg" alt="TelemetryDashboard: settings on macOS" width="400" height="473"/></a><figcaption>macOS — settings</figcaption></figure>
+</div>
 <section class="panel"><h2>Purpose</h2><p style="margin:0;color:var(--muted)">The front end is a SwiftUI dashboard on iOS, iPadOS, and macOS, plus widgets. A separate Swift <code>telemetry-agent</code> samples a Mac and serves a read-only <code>/stat</code> API. The dashboard can also discover Spark-compatible hosts over Bonjour (<code>_sparkesp32._tcp</code>) or by hostname and show their stats. The Spark-side agent lives in the companion <a href="./sparkesp32-rust.html">SparkESP32</a> Rust project and speaks the same HTTP protocol; Telemetry does not embed that backend.</p></section>
 <section class="panel"><h2>Key features</h2><ul><li>Read-only SwiftUI dashboards and widgets on iOS, iPadOS, and macOS</li><li>Swift telemetry-agent for Mac CPU, memory, GPU, temperature, and power</li><li>Optional Spark-compatible hosts over Bonjour or hostname</li></ul></section>
 <section class="panel"><h2>Agent options</h2>
