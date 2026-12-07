@@ -3,3 +3,11 @@ PLAN.md
 AGENTS.md
 PROJECT-LIST.md
 AUDIT.md
+
+# Unpublished project pages (local only)
+projects/token-family.html
+projects/training-family.html
+assets/tokenfamily-card.svg
+
+# macOS
+.DS_Store
