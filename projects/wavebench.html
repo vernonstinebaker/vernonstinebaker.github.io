@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="description" content="Vernon Stinebaker portfolio — agent infra, MCP servers, apps, and open-source contributions."/>
+<title>Wavebench — Vernon Stinebaker</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"/><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&amp;family=IBM+Plex+Mono:wght@400;500&amp;family=Source+Sans+3:wght@400;600&amp;display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="../css/styles.css"/>
+</head><body><a class="skip" href="#main">Skip to content</a>
+<header class="site-header"><div class="wrap"><div class="nav">
+<a class="brand" href="../index.html"><span class="brand-mark" aria-hidden="true"></span><span class="brand-text">Vernon Stinebaker</span></a>
+<nav class="nav-links" aria-label="Primary">
+<a href="../index.html#infra">Infra</a><a href="../index.html#mcp">MCP</a><a href="../index.html#fleet">Fleet</a>
+<a href="../index.html#apps">Apps</a><a href="../index.html#contrib">Contrib</a>
+<a href="../profile.html">Profile</a>
+<a href="https://github.com/vernonstinebaker" rel="noopener">GitHub</a><a href="https://x.com/vernons" rel="noopener">X</a>
+</nav></div></div></header>
+
+<main id="main" class="wrap">
+<article class="detail-hero">
+<div class="crumb"><a href="../index.html">Portfolio</a> / Wavebench</div>
+<span class="badge ">Personal</span>
+<h1>Wavebench</h1>
+<p class="detail-lead">Real-time Metal 2D wave-equation acoustic chamber — draw rooms and materials, watch pressure waves reflect and diffract at 60 fps, audition live CoreAudio convolution reverb, and export stereo .wav Impulse Responses.</p>
+<div class="detail-actions"><a class="btn btn-primary" href="https://github.com/vernonstinebaker/wavebench" rel="noopener">GitHub</a><a class="btn btn-ghost" href="../index.html">← All projects</a></div>
+</article>
+<figure class="figure figure-card"><img src="../assets/wavebench-card.svg" alt="Wavebench"/></figure>
+<div class="shot-gallery">
+<figure class="figure figure-shot"><a class="shot-link" href="../assets/wavebench-whispering-dark.png" target="_blank" rel="noopener"><img src="../assets/wavebench-whispering-dark-sm.jpg" alt="Wavebench: Whispering Gallery elliptical chamber in dark Schlieren mode" width="480" height="300"/></a><figcaption>Whispering Gallery (Dark)</figcaption></figure>
+<figure class="figure figure-shot"><a class="shot-link" href="../assets/wavebench-whispering-light.png" target="_blank" rel="noopener"><img src="../assets/wavebench-whispering-light-sm.jpg" alt="Wavebench: Whispering Gallery in warm Drafting Vellum light mode" width="480" height="300"/></a><figcaption>Whispering Gallery (Light)</figcaption></figure>
+<figure class="figure figure-shot"><a class="shot-link" href="../assets/wavebench-double-slit.png" target="_blank" rel="noopener"><img src="../assets/wavebench-double-slit-sm.jpg" alt="Wavebench: Double-Slit diffraction fringes in Interference mode" width="480" height="300"/></a><figcaption>Double-Slit Diffraction</figcaption></figure>
+<figure class="figure figure-shot"><a class="shot-link" href="../assets/wavebench-cathedral-blueprint.png" target="_blank" rel="noopener"><img src="../assets/wavebench-cathedral-blueprint-sm.jpg" alt="Wavebench: Cathedral Transept rendered in cyanotype Blueprint mode" width="480" height="300"/></a><figcaption>Cathedral Transept (Blueprint)</figcaption></figure>
+</div>
+<section class="panel"><h2>Purpose</h2><p style="margin:0;color:var(--muted)">Most impulse responses have to be recorded in a physical room with hardware microphones or rendered offline in 3D research packages. Wavebench turns architectural acoustics into an instant macOS instrument: sketch a floorplan in concrete, glass, timber, foam, or velvet, watch waves converge live on Metal, hear the room immediately via CoreAudio convolution, and export the stereo .wav Impulse Response.</p></section>
+<section class="panel"><h2>Key features</h2><ul><li>Real-time Metal 2D FDTD wave-equation compute shader with 1st-order Mur absorbing boundaries and cubic velocity-damped sponge layer</li><li>Four optical visualizers (Schlieren, Interference, Energy SPL, Blueprint cyanotype) with 4-tap anti-aliased architectural wall rendering</li><li>Six built-in architectural presets (Whispering Gallery, Baffled Studio, Double-Slit, Cathedral Transept, Helmholtz Cavity, Anechoic Room) plus freehand wall/material drawing and undo/redo</li><li>Live Accelerate/vDSP telemetry: RT60 (T30/T20), EDT, C80, D50, DRR, IACC, stereo impulse waveform, Schroeder EDC decay curve, and 1/3-octave FFT spectrum</li><li>Built-in CoreAudio convolution auditioning with five synthesized dry stimuli (or custom audio import) and equal-power wet/dry mix</li><li>Pure-Swift 24-bit PCM and 32-bit IEEE Float stereo .wav Impulse Response export (44.1 / 48 kHz), Markdown/JSON acoustic reports, and JSON chamber documents</li></ul></section>
+<section class="panel"><h2>Status &amp; role</h2>
+<dl class="kv">
+<dt>Marked as</dt><dd>Wavebench</dd>
+<dt>Role</dt><dd>Personal</dd>
+<dt>Visibility</dt><dd>Public</dd>
+<dt>Language</dt><dd>Swift</dd>
+<dt>Tech</dt><dd>Swift, Metal, SwiftUI, CoreAudio, vDSP, macOS</dd>
+<dt>Activity</dt><dd data-stats-pushed="vernonstinebaker/wavebench" data-stats-date-format="ymd">2026-12-25</dd>
+<dt>Stars / forks</dt><dd data-stats-stars-forks="vernonstinebaker/wavebench">0 / 0</dd>
+</dl></section>
+<section class="panel"><h2>Highlights</h2><p style="color:var(--muted);margin:0">Built with Swift 6, SwiftUI, AppKit, Metal, Accelerate/vDSP, and AVAudioEngine with zero third-party dependencies, zero accounts, and zero permission prompts. Verified with 22 Swift Testing tests (including RT60 accuracy, Mur ABC anechoic decay, stereo ITD, and WAV round-trips) and zero compiler warnings.</p></section>
+<p class="note">Public portfolio facts only. No secrets, tokens, or local-environment details.</p>
+</main>
+<footer class="site-footer"><div class="wrap footer-row"><div>
+<div>© 2026 Vernon Stinebaker</div>
+<div>Local source of truth, open where it helps.</div>
+</div><div class="footer-links"><a href="../profile.html">Profile</a><a href="https://github.com/vernonstinebaker" rel="noopener">GitHub</a><a href="https://x.com/vernons" rel="noopener">@vernons</a></div></div></footer><script src="../data/stats.js"></script><script src="../js/stats.js" defer></script><script src="../js/lightbox.js" defer></script></body></html>

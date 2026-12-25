@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#13161b"/>
+      <stop offset="100%" stop-color="#0b0d11"/>
+    </linearGradient>
+    <linearGradient id="bar" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f5a33d"/>
+      <stop offset="100%" stop-color="#4ba3f7"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#bg)"/>
+  <!-- Subtle elliptical whispering gallery & Schlieren arcs -->
+  <g transform="translate(885 338)" fill="none">
+    <ellipse cx="0" cy="0" rx="220" ry="132" stroke="#d4af6e" stroke-width="5" opacity=".48"/>
+    <circle cx="-132" cy="0" r="38" stroke="#f5a33d" stroke-width="4" opacity=".55"/>
+    <circle cx="-132" cy="0" r="76" stroke="#4ba3f7" stroke-width="3.5" opacity=".42"/>
+    <circle cx="-132" cy="0" r="118" stroke="#f5a33d" stroke-width="3" opacity=".32"/>
+    <circle cx="-132" cy="0" r="160" stroke="#4ba3f7" stroke-width="2.5" opacity=".22"/>
+    <circle cx="132" cy="0" r="34" stroke="#4ba3f7" stroke-width="3.5" opacity=".46"/>
+    <circle cx="132" cy="0" r="68" stroke="#f5a33d" stroke-width="2.5" opacity=".28"/>
+    <circle cx="-132" cy="0" r="10" fill="#f5a33d"/>
+    <circle cx="132" cy="0" r="9" fill="#4ba3f7"/>
+  </g>
+  <rect x="64" y="64" width="12" height="547" fill="url(#bar)"/>
+  <text x="110" y="160" fill="#f5a33d" font-family="IBM Plex Mono, monospace" font-size="28" letter-spacing="4">Swift · Metal · CoreAudio</text>
+  <text x="110" y="280" fill="#eeebe3" font-family="Georgia, serif" font-size="72" font-weight="600">Wavebench</text>
+  <text x="110" y="352" fill="#9aa3b2" font-family="Helvetica, Arial, sans-serif" font-size="30">Real-time 2D wave-equation acoustic chamber</text>
+  <text x="110" y="394" fill="#9aa3b2" font-family="Helvetica, Arial, sans-serif" font-size="30">&amp; stereo impulse-response studio for macOS</text>
+  <text x="110" y="600" fill="#6b7382" font-family="IBM Plex Mono, monospace" font-size="22">vernonstinebaker · portfolio card</text>
+</svg>
