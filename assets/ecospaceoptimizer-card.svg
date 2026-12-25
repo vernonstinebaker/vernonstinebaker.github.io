@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="EcoSpace Optimizer — Spatial Room Studio and Eco-Layout Optimizer">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F7F4EE"/>
+      <stop offset="100%" stop-color="#EAE4D9"/>
+    </linearGradient>
+    <linearGradient id="sunbeam" x1="0" y1="0" x2="0.4" y2="1">
+      <stop offset="0%" stop-color="#E9B949" stop-opacity="0.46"/>
+      <stop offset="100%" stop-color="#E9B949" stop-opacity="0.04"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#2D6A4F" stroke-opacity="0.09" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="675" fill="url(#bg)"/>
+  <rect width="1200" height="675" fill="url(#grid)"/>
+
+  <!-- Left column typography -->
+  <g transform="translate(76, 128)">
+    <rect x="0" y="0" width="166" height="32" rx="16" fill="#E3EEE8" stroke="#2D6A4F" stroke-opacity="0.35"/>
+    <text x="83" y="21" text-anchor="middle" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="13" font-weight="500" fill="#2D6A4F" letter-spacing="0.8">SPATIAL STUDIO</text>
+
+    <text x="0" y="112" font-family="Fraunces, Georgia, serif" font-size="68" font-weight="600" fill="#1C1E21" letter-spacing="-1">EcoSpace</text>
+    <text x="0" y="180" font-family="Fraunces, Georgia, serif" font-size="68" font-weight="600" fill="#2D6A4F" letter-spacing="-1">Optimizer</text>
+
+    <text x="0" y="236" font-family="Source Sans 3, -apple-system, sans-serif" font-size="24" fill="#4E534A">
+      <tspan x="0" dy="0">On-device 2D floorplans, SceneKit 3D rooms,</tspan>
+      <tspan x="0" dy="34">walkway flow &amp; daylight eco-optimization.</tspan>
+    </text>
+
+    <g transform="translate(0, 324)" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="14" font-weight="500">
+      <rect x="0" y="0" width="96" height="36" rx="18" fill="#FFFFFF" stroke="#DDD8CE"/>
+      <text x="48" y="23" text-anchor="middle" fill="#1C1E21">Swift 6</text>
+      <rect x="108" y="0" width="108" height="36" rx="18" fill="#FFFFFF" stroke="#DDD8CE"/>
+      <text x="162" y="23" text-anchor="middle" fill="#1C1E21">SwiftUI</text>
+      <rect x="228" y="0" width="118" height="36" rx="18" fill="#FFFFFF" stroke="#DDD8CE"/>
+      <text x="287" y="23" text-anchor="middle" fill="#1C1E21">SceneKit</text>
+      <rect x="358" y="0" width="114" height="36" rx="18" fill="#FFFFFF" stroke="#DDD8CE"/>
+      <text x="415" y="23" text-anchor="middle" fill="#2D6A4F">iOS / USDZ</text>
+    </g>
+  </g>
+
+  <!-- Right column architectural isometric room -->
+  <g transform="translate(650, 88)">
+    <!-- Soft shadow -->
+    <polygon points="240,470 50,368 240,266 430,368" fill="#18261E" fill-opacity="0.11"/>
+    <!-- Slab edge -->
+    <polygon points="50,336 240,438 240,456 50,354" fill="#1E362A"/>
+    <polygon points="240,438 430,336 430,354 240,456" fill="#14271E"/>
+    <!-- Floor -->
+    <polygon points="240,234 50,336 240,438 430,336" fill="#FAF7F0"/>
+    <!-- Left wall -->
+    <polygon points="50,336 240,234 240,70 50,172" fill="#2D6A4F"/>
+    <!-- Right wall -->
+    <polygon points="240,234 430,336 430,172 240,70" fill="#1F4C38"/>
+    <!-- Window -->
+    <polygon points="94,256 196,201 196,122 94,177" fill="#FDE08B"/>
+    <line x1="145" y1="228" x2="145" y2="149" stroke="#1F4C38" stroke-width="5"/>
+    <line x1="94" y1="216" x2="196" y2="161" stroke="#1F4C38" stroke-width="5"/>
+    <!-- Sunbeam -->
+    <polygon points="94,312 196,257 324,326 218,383" fill="url(#sunbeam)"/>
+    <!-- Rug -->
+    <polygon points="184,322 288,266 376,313 272,369" fill="#DCEAE2" stroke="#2D6A4F" stroke-opacity="0.3" stroke-width="1.5"/>
+    <!-- Sofa -->
+    <polygon points="262,258 346,303 346,272 262,227" fill="#C96A3B"/>
+    <polygon points="262,227 346,272 372,258 288,213" fill="#DC8355"/>
+    <polygon points="346,303 372,289 372,258 346,272" fill="#A65229"/>
+    <!-- Coffee Table -->
+    <polygon points="198,328 246,354 282,334 234,308" fill="#FFFFFF"/>
+    <polygon points="198,328 246,354 246,368 198,342" fill="#DFD9CE"/>
+    <polygon points="246,354 282,334 282,348 246,368" fill="#C8C1B4"/>
+    <!-- Planter + plant -->
+    <polygon points="118,326 144,340 144,318 118,304" fill="#C96A3B"/>
+    <polygon points="144,340 170,326 170,304 144,318" fill="#A65229"/>
+    <ellipse cx="144" cy="278" rx="18" ry="30" fill="#2D6A4F"/>
+    <ellipse cx="158" cy="284" rx="15" ry="25" fill="#52B788"/>
+    <!-- Score pill floating badge -->
+    <g transform="translate(274, 384)">
+      <rect x="0" y="0" width="166" height="58" rx="16" fill="#FFFFFF" stroke="#DDD8CE" stroke-width="1.5"/>
+      <text x="18" y="23" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="11" font-weight="500" fill="#5C6058" letter-spacing="0.8">SCORE</text>
+      <text x="18" y="47" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="22" font-weight="600" fill="#2D6A4F">69 → 87</text>
+      <text x="148" y="43" text-anchor="end" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="13" font-weight="600" fill="#C96A3B">+18</text>
+    </g>
+    <!-- Crisp outline -->
+    <polygon points="50,172 240,70 430,172 430,336 240,438 50,336" fill="none" stroke="#1C1E21" stroke-width="3" stroke-linejoin="round"/>
+  </g>
+</svg>
