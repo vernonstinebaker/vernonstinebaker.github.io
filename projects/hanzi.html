@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="description" content="Hanzi — Chinese with the pinyin under every character, and a handwriting worksheet to print, on macOS, iOS and iPadOS."/>
+<title>Hanzi — Vernon Stinebaker</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"/><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&amp;family=IBM+Plex+Mono:wght@400;500&amp;family=Source+Sans+3:wght@400;600&amp;display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="../css/styles.css"/>
+</head><body><a class="skip" href="#main">Skip to content</a>
+<header class="site-header"><div class="wrap"><div class="nav">
+<a class="brand" href="../index.html"><span class="brand-mark" aria-hidden="true"></span><span class="brand-text">Vernon Stinebaker</span></a>
+<nav class="nav-links" aria-label="Primary">
+<a href="../index.html#infra">Infra</a><a href="../index.html#mcp">MCP</a><a href="../index.html#fleet">Fleet</a>
+<a href="../index.html#apps">Apps</a><a href="../index.html#contrib">Contrib</a>
+<a href="../profile.html">Profile</a>
+<a href="https://github.com/vernonstinebaker" rel="noopener">GitHub</a><a href="https://x.com/vernons" rel="noopener">X</a>
+</nav></div></div></header>
+
+<main id="main" class="wrap">
+<article class="detail-hero">
+<div class="crumb"><a href="../index.html">Portfolio</a> / Hanzi</div>
+<span class="badge ">Personal</span>
+<h1>Hanzi</h1>
+<p class="detail-lead">Chinese with the pinyin under every character, and a handwriting worksheet to print — on the Mac, the iPhone and the iPad.</p>
+<div class="detail-actions"><a class="btn btn-primary" href="https://github.com/vernonstinebaker/hanzi" rel="noopener">GitHub</a><a class="btn btn-ghost" href="../index.html">← All projects</a></div>
+</article>
+<figure class="figure figure-card"><img src="../assets/hanzi-card.svg" alt="Hanzi"/></figure>
+<div class="shot-gallery">
+<figure class="figure figure-shot"><a class="shot-link" href="../assets/hanzi-mac-reading.jpg" target="_blank" rel="noopener"><img src="../assets/hanzi-mac-reading-sm.jpg" alt="Hanzi on the Mac: a chapter of the Dao De Jing to read, with the pinyin under every character" width="480" height="344"/></a><figcaption>Reading a chapter (Mac)</figcaption></figure>
+<figure class="figure figure-shot"><a class="shot-link" href="../assets/hanzi-mac-worksheet.jpg" target="_blank" rel="noopener"><img src="../assets/hanzi-mac-worksheet-sm.jpg" alt="Hanzi on the Mac: the same text as a practice worksheet of squares" width="480" height="344"/></a><figcaption>The practice worksheet (Mac)</figcaption></figure>
+<figure class="figure figure-shot"><a class="shot-link" href="../assets/hanzi-iphone-reading.jpg" target="_blank" rel="noopener"><img src="../assets/hanzi-iphone-reading-sm.jpg" alt="Hanzi on the iPhone: a page to read" width="280" height="608"/></a><figcaption>Reading (iPhone)</figcaption></figure>
+<figure class="figure figure-shot"><a class="shot-link" href="../assets/hanzi-iphone-worksheet.jpg" target="_blank" rel="noopener"><img src="../assets/hanzi-iphone-worksheet-sm.jpg" alt="Hanzi on the iPhone: the practice worksheet" width="280" height="608"/></a><figcaption>The practice worksheet (iPhone)</figcaption></figure>
+<figure class="figure figure-shot"><a class="shot-link" href="../assets/hanzi-ipad-reading.jpg" target="_blank" rel="noopener"><img src="../assets/hanzi-ipad-reading-sm.jpg" alt="Hanzi on the iPad: the first chapter of the Dao De Jing to read, with the pinyin under every character" width="360" height="480"/></a><figcaption>Reading (iPad)</figcaption></figure>
+</div>
+<section class="panel"><h2>Purpose</h2><p style="margin:0;color:var(--muted)">A reader of Chinese wants to see the characters with their pinyin under them, and a learner wants the same text as squares to write in. Hanzi takes Chinese — typed, pasted, dropped on the window, opened from a PDF, a Word document or a text file, or photographed — and shows it as a page to read, with the pinyin under every character in the order the text was written, and as a worksheet of 田字格 squares fitted to the paper it will be printed on. The pinyin comes from the phrase around a character, so 行 reads xíng on its own and háng in 银行. Nothing leaves the machine: the text is read with Apple's Vision framework on the device.</p></section>
+<section class="panel"><h2>Key features</h2><ul><li>Pinyin under every character, polyphonic characters read from the phrase around them, punctuation written with the character it follows</li><li>Read first, write second: the page is the text itself, and the practice worksheet is a mode the reader turns on</li><li>A page is a sheet of paper — a worksheet page is the whole sheet it is printed on, a page to read is only as tall as the text on it</li><li>Page setup: A4, Letter, A5 or Legal, the grid fitted to the paper, the size of the characters set by hand, and the lines of the grid left out if wanted</li><li>On-device OCR in Simplified or Traditional Chinese, and a text library with the Dao De Jing, one chapter to a page</li><li>Print and Share write the whole document as a PDF, in the same layout as the screen</li><li>One SwiftUI core shared by the macOS, iOS and iPadOS apps, with a debug-only harness that drives the real windows</li></ul></section>
+<section class="panel"><h2>Status &amp; role</h2>
+<dl class="kv">
+<dt>Marked as</dt><dd>Hanzi</dd>
+<dt>Role</dt><dd>Personal</dd>
+<dt>Visibility</dt><dd>Public</dd>
+<dt>Language</dt><dd>Swift</dd>
+<dt>Tech</dt><dd>Swift, SwiftUI, Vision, PDFKit, macOS, iOS, iPadOS</dd>
+<dt>Activity</dt><dd data-stats-pushed="vernonstinebaker/hanzi" data-stats-date-format="ymd">2026-12-26</dd>
+<dt>Stars / forks</dt><dd data-stats-stars-forks="vernonstinebaker/hanzi">0 / 0</dd>
+</dl></section>
+<section class="panel"><h2>Highlights</h2><p style="color:var(--muted);margin:0">Built with Swift 6 and SwiftUI with zero third-party dependencies, no network calls and no accounts. The pinyin table is generated from mozillazg/pinyin-data and embedded in the library. Verified by an unattended run that launched the real apps on macOS and on iPhone and iPad Simulators: 296 tests in 18 suites, of which 290 run on the iOS Simulator, and twelve rounds of scripted runs with screenshots kept in the repository.</p></section>
+<p class="note">Public portfolio facts only. No secrets, tokens, or local-environment details.</p>
+</main>
+<footer class="site-footer"><div class="wrap footer-row"><div>
+<div>© 2026 Vernon Stinebaker</div>
+<div>Local source of truth, open where it helps.</div>
+</div><div class="footer-links"><a href="../profile.html">Profile</a><a href="https://github.com/vernonstinebaker" rel="noopener">GitHub</a><a href="https://x.com/vernons" rel="noopener">@vernons</a></div></div></footer><script src="../data/stats.js"></script><script src="../js/stats.js" defer></script><script src="../js/lightbox.js" defer></script></body></html>

@@ -23,6 +23,7 @@
     "vernonstinebaker/UnifiedScanner",
     "vernonstinebaker/WebhookMux",
     "vernonstinebaker/ZeroControl",
+    "vernonstinebaker/hanzi",
     "vernonstinebaker/iamhere-backend",
     "vernonstinebaker/iamhere-frontend",
     "vernonstinebaker/iamhere-swiftapp",
