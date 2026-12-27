@@ -142,6 +142,8 @@ a{color:var(--accent-2);text-decoration-thickness:1px;text-underline-offset:3px}
 .filters button[data-tag="iOS"]{--tag-color:#ff7a9c}
 .chip[data-tag="macOS"]{--tag-color:#9b87f5}
 .filters button[data-tag="macOS"]{--tag-color:#9b87f5}
+.chip[data-tag="Android"]{--tag-color:#a4c639}
+.filters button[data-tag="Android"]{--tag-color:#a4c639}
 .chip[data-tag="MCP"]{--tag-color:#3dbdb0}
 .filters button[data-tag="MCP"]{--tag-color:#3dbdb0}
 .chip[data-tag="DGX Spark"]{--tag-color:#8bc34a}

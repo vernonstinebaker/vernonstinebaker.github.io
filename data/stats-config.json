@@ -1,5 +1,7 @@
 {
   "repos": [
+    "ThinkOffApp/tensorfold-android",
+    "ThinkOffApp/tensorfold-iphone",
     "nullclaw/nullboiler",
     "nullclaw/nullclaw",
     "nullclaw/nullhub",
@@ -53,6 +55,14 @@
       "role": ""
     },
     "zeroclaw-labs/zeroclaw": {
+      "author": "vernonstinebaker",
+      "role": ""
+    },
+    "ThinkOffApp/tensorfold-android": {
+      "author": "vernonstinebaker",
+      "role": ""
+    },
+    "ThinkOffApp/tensorfold-iphone": {
       "author": "vernonstinebaker",
       "role": ""
     }

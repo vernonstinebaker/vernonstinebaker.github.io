@@ -5,7 +5,7 @@
   // Curated filters only: languages and platforms, in this order.
   const PRIMARY_TAGS = [
     "Swift", "Zig", "Rust", "Java",
-    "SwiftUI", "iOS", "macOS", "MCP", "DGX Spark"
+    "SwiftUI", "iOS", "macOS", "Android", "MCP", "DGX Spark"
   ];
 
   const sections = Array.prototype.slice.call(document.querySelectorAll("main .section"));
@@ -36,7 +36,7 @@
 
     const TAG_COLORS = {
       Swift: "#6ea8d8", Zig: "#f0a202", Rust: "#e5734a", Java: "#c45c26",
-      SwiftUI: "#4cc3d9", iOS: "#ff7a9c", macOS: "#9b87f5", MCP: "#3dbdb0",
+      SwiftUI: "#4cc3d9", iOS: "#ff7a9c", macOS: "#9b87f5", Android: "#a4c639", MCP: "#3dbdb0",
       "DGX Spark": "#8bc34a"
     };
 
