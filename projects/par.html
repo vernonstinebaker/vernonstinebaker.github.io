@@ -21,20 +21,20 @@
 <div class="crumb"><a href="../index.html">Portfolio</a> / PAR</div>
 <span class="badge-row"><span class="badge">Personal</span><span class="badge private">Private</span></span>
 <h1>PAR</h1>
-<p class="detail-lead">Plan, Act, Reflect — minimalist iOS companion app.</p>
+<p class="detail-lead">Plan, Act, Reflect — minimalist iOS &amp; iPadOS companion app.</p>
 <p class="note" style="margin:.75rem 0 0">Source is private.</p>
 <div class="detail-actions"><a class="btn btn-ghost" href="../index.html">← All projects</a></div>
 </article>
 <figure class="figure figure-card"><img src="../assets/par-card.svg" alt="PAR"/></figure>
 <div class="shot-gallery">
-<figure class="figure figure-shot"><a class="shot-link" href="../assets/par-dashboard-iphone.jpg" target="_blank" rel="noopener"><img src="../assets/par-dashboard-iphone-sm.jpg" alt="PAR: Empty Dashboard" width="360" height="782"/></a><figcaption>Dashboard — empty cycle start</figcaption></figure>
-<figure class="figure figure-shot"><a class="shot-link" href="../assets/par-ideas-iphone.jpg" target="_blank" rel="noopener"><img src="../assets/par-ideas-iphone-sm.jpg" alt="PAR: Empty Ideas & Topics" width="360" height="782"/></a><figcaption>Ideas & Topics — empty inbox</figcaption></figure>
-<figure class="figure figure-shot"><a class="shot-link" href="../assets/par-learnings-iphone.jpg" target="_blank" rel="noopener"><img src="../assets/par-learnings-iphone-sm.jpg" alt="PAR: Empty Learnings" width="360" height="782"/></a><figcaption>Learnings — no cycles yet</figcaption></figure>
-<figure class="figure figure-shot"><a class="shot-link" href="../assets/par-settings-iphone.jpg" target="_blank" rel="noopener"><img src="../assets/par-settings-iphone-sm.jpg" alt="PAR: Settings" width="360" height="782"/></a><figcaption>Settings — on-device storage, no personal data</figcaption></figure>
-<figure class="figure figure-shot"><a class="shot-link" href="../assets/par-ipad-dashboard.png" target="_blank" rel="noopener"><img src="../assets/par-ipad-dashboard-sm.jpg" alt="PAR: dashboard on iPad, empty state" width="480" height="640"/></a><figcaption>iPad — dashboard</figcaption></figure>
+<figure class="figure figure-shot"><a class="shot-link" href="../assets/par-dashboard-iphone.jpg" target="_blank" rel="noopener"><img src="../assets/par-dashboard-iphone-sm.jpg" alt="PAR: Dashboard with synthetic captured ideas" width="360" height="782"/></a><figcaption>Dashboard — start a cycle or launch a recent idea</figcaption></figure>
+<figure class="figure figure-shot"><a class="shot-link" href="../assets/par-ideas-iphone.jpg" target="_blank" rel="noopener"><img src="../assets/par-ideas-iphone-sm.jpg" alt="PAR: Ideas &amp; Topics inbox with synthetic data" width="360" height="782"/></a><figcaption>Ideas &amp; Topics — quick capture and one-tap start</figcaption></figure>
+<figure class="figure figure-shot"><a class="shot-link" href="../assets/par-learnings-iphone.jpg" target="_blank" rel="noopener"><img src="../assets/par-learnings-iphone-sm.jpg" alt="PAR: Learnings wisdom archive with synthetic cycles" width="360" height="782"/></a><figcaption>Learnings — filterable archive with Markdown export</figcaption></figure>
+<figure class="figure figure-shot"><a class="shot-link" href="../assets/par-settings-iphone.jpg" target="_blank" rel="noopener"><img src="../assets/par-settings-iphone-sm.jpg" alt="PAR: Settings showing on-device SQLite storage" width="360" height="782"/></a><figcaption>Settings — on-device SQLite storage, no personal data</figcaption></figure>
+<figure class="figure figure-shot"><a class="shot-link" href="../assets/par-ipad-dashboard.png" target="_blank" rel="noopener"><img src="../assets/par-ipad-dashboard-sm.jpg" alt="PAR: dashboard on iPad with synthetic data" width="480" height="640"/></a><figcaption>iPad — readable-width dashboard</figcaption></figure>
 </div>
-<section class="panel"><h2>Purpose</h2><p style="margin:0;color:var(--muted)">Minimalist iOS companion for Plan/Act/Reflect loops. Modular SPM workspace (PARCore + PARKit) with thin app wrapper; PARCore is pure Foundation (no SwiftUI) holding domain models and loop state.</p></section>
-<section class="panel"><h2>Key features</h2><ul><li>Cycle / GoalOrTopic / Timebox / Decision domain models</li><li>PARCore zero-UI core with TDD via swift test</li><li>SwiftUI in PARKit; iOS 18+ (optimized for newer iOS)</li></ul></section>
+<section class="panel"><h2>Purpose</h2><p style="margin:0;color:var(--muted)">Minimalist iOS &amp; iPadOS companion for calm, guilt-free Plan/Act/Reflect loops. Modular Swift 6 SPM workspace (PARCore + PARKit) with a thin app wrapper; PARCore is pure Foundation + SQLite3 (zero UI imports) holding domain models, state machine, persistence, and Markdown export.</p></section>
+<section class="panel"><h2>Key features</h2><ul><li>Cycle / GoalOrTopic / Timebox / Decision domain models with pause/resume, overshot count-up, and Open-Ended containers</li><li>4-tab native navigation (Cycle, Ideas, Learnings, Settings) with Siri AppIntents capture, Thinking Partner ICF prompts, and Markdown export</li><li>Hardened on-device WAL SQLite3 persistence with additive schema migration and automatic legacy JSONL migration</li><li>Swift 6 strict concurrency, @MainActor @Observable (zero Combine), WCAG AA adaptive Light/Dark palette, and Reduce Motion support</li><li>Zero external dependencies; 77 Swift Testing tests with mutation-checked invariants</li></ul></section>
 
 <section class="panel"><h2>Status &amp; role</h2>
 <dl class="kv">
@@ -42,11 +42,11 @@
 <dt>Role</dt><dd>Personal</dd>
 <dt>Visibility</dt><dd>Private</dd>
 <dt>Language</dt><dd>Swift</dd>
-<dt>Tech</dt><dd>Swift, SwiftUI, SPM</dd>
-<dt>Activity</dt><dd>2026-09-18</dd>
+<dt>Tech</dt><dd>Swift 6, SwiftUI, SPM, SQLite3, AppIntents</dd>
+<dt>Activity</dt><dd>2026-12-29</dd>
 <dt>Stars / forks</dt><dd>— / —</dd>
 </dl></section>
-<section class="panel"><h2>Highlights</h2><p style="color:var(--muted);margin:0">See repository history for details.</p></section>
+<section class="panel"><h2>Highlights</h2><p style="color:var(--muted);margin:0">Screenshots show opt-in synthetic demo fixtures. Source repository is private; no public license grant.</p></section>
 <p class="note">Public portfolio facts only. No secrets, tokens, or local-environment details.</p>
 </main>
 <footer class="site-footer"><div class="wrap footer-row"><div>
