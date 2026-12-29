@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="description" content="Vernon Stinebaker portfolio — agent infra, MCP servers, apps, and open-source contributions."/>
+<title>BonjourScanner — Vernon Stinebaker</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"/><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&amp;family=IBM+Plex+Mono:wght@400;500&amp;family=Source+Sans+3:wght@400;600&amp;display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="../css/styles.css"/>
+</head><body><a class="skip" href="#main">Skip to content</a>
+<header class="site-header"><div class="wrap"><div class="nav">
+<a class="brand" href="../index.html"><span class="brand-mark" aria-hidden="true"></span><span class="brand-text">Vernon Stinebaker</span></a>
+<nav class="nav-links" aria-label="Primary">
+<a href="../index.html#infra">Infra</a><a href="../index.html#mcp">MCP</a><a href="../index.html#fleet">Fleet</a>
+<a href="../index.html#apps">Apps</a><a href="../index.html#contrib">Contrib</a>
+<a href="../profile.html">Profile</a>
+<a href="https://github.com/vernonstinebaker" rel="noopener">GitHub</a><a href="https://x.com/vernons" rel="noopener">X</a>
+</nav></div></div></header>
+
+<main id="main" class="wrap">
+<article class="detail-hero">
+<div class="crumb"><a href="../index.html">Portfolio</a> / BonjourScanner</div>
+<span class="badge ">Personal</span>
+<h1>BonjourScanner</h1>
+<p class="detail-lead">A fast, lightweight network discovery and device identification app for macOS, iPadOS, and iOS built with Swift 6, SwiftUI, and @Observable — async mDNS discovery, ARP &amp; OUI lookup, and explainable device classification.</p>
+<div class="detail-actions"><a class="btn btn-primary" href="https://github.com/vernonstinebaker/BonjourScanner" rel="noopener">GitHub</a><a class="btn btn-ghost" href="../index.html">← All projects</a></div>
+</article>
+<figure class="figure figure-card"><img src="../assets/bonjourscanner-card.svg" alt="BonjourScanner"/></figure>
+<div class="shot-gallery">
+<figure class="figure figure-shot"><a class="shot-link" href="../assets/bonjourscanner-macos-dark.jpg" target="_blank" rel="noopener"><img src="../assets/bonjourscanner-macos-dark-sm.jpg" alt="BonjourScanner on macOS (Dark): split view with synthetic RFC 5737 devices and detail inspector" width="480" height="317"/></a><figcaption>macOS — Dark</figcaption></figure>
+<figure class="figure figure-shot"><a class="shot-link" href="../assets/bonjourscanner-macos-light.jpg" target="_blank" rel="noopener"><img src="../assets/bonjourscanner-macos-light-sm.jpg" alt="BonjourScanner on macOS (Light): split view with emerald accents and device filters" width="480" height="317"/></a><figcaption>macOS — Light</figcaption></figure>
+<figure class="figure figure-shot"><a class="shot-link" href="../assets/bonjourscanner-settings-about.jpg" target="_blank" rel="noopener"><img src="../assets/bonjourscanner-settings-about-sm.jpg" alt="BonjourScanner Settings &amp; About view on macOS with sidebar navigation and version stamp" width="480" height="317"/></a><figcaption>Settings &amp; About</figcaption></figure>
+<figure class="figure figure-shot"><a class="shot-link" href="../assets/bonjourscanner-settings-diagnostics.jpg" target="_blank" rel="noopener"><img src="../assets/bonjourscanner-settings-diagnostics-sm.jpg" alt="BonjourScanner Diagnostics view on macOS showing filterable discovery logs" width="480" height="317"/></a><figcaption>Diagnostics Logs</figcaption></figure>
+<figure class="figure figure-shot"><a class="shot-link" href="../assets/bonjourscanner-ipad-dark.jpg" target="_blank" rel="noopener"><img src="../assets/bonjourscanner-ipad-dark-sm.jpg" alt="BonjourScanner on iPadOS (Dark): split view listing devices alongside full detail inspector" width="360" height="480"/></a><figcaption>iPadOS — Split View</figcaption></figure>
+<figure class="figure figure-shot"><a class="shot-link" href="../assets/bonjourscanner-ios-dark.jpg" target="_blank" rel="noopener"><img src="../assets/bonjourscanner-ios-dark-sm.jpg" alt="BonjourScanner on iOS (Dark): compact device list with search bar clearance" width="220" height="480"/></a><figcaption>iOS — Compact List</figcaption></figure>
+</div>
+<section class="panel"><h2>Purpose</h2><p style="margin:0;color:var(--muted)">Inspecting what is running on a local network shouldn't require heavy packet analyzers or cryptic command-line pipelines. BonjourScanner combines async Bonjour/mDNS browsing, macOS ARP and IEEE OUI vendor lookup, and a transparent classification pipeline in a clean, native SwiftUI app — with deterministic offline demo fixtures for safe exploration and screenshots.</p></section>
+<section class="panel"><h2>Key features</h2><ul><li>Async Bonjour/mDNS discovery via <code>BonjourBrowser</code> emitting an <code>AsyncStream&lt;BonjourEvent&gt;</code> with resolve deduplication and cooldown handling</li><li>macOS ARP routing-table parsing (<code>sysctl</code>) and once-cached IEEE <code>oui.csv</code> vendor lookup executed completely off the main actor</li><li>Strategy-based <code>DeviceClassifier</code> evaluating model hints, hostname patterns, service signatures, and vendor combinations with confidence levels and explanations</li><li>Adaptive Light &amp; Dark SwiftUI interface: <code>NavigationSplitView</code> with auto-selected detail inspector on macOS and iPadOS, compact <code>NavigationStack</code> on iOS</li><li><code>+N</code> multi-IP badges, copyable IP and MAC chips with checkmark confirmation, relative timestamps, and human-readable service labels (including Media Remote and Time Machine)</li><li>macOS Settings window with General, Diagnostics (live filterable log viewer with copy/clear), Storage (honest iCloud vs local fallback status), and About version stamp</li><li>Local atomic snapshot persistence via <code>DeviceSnapshotStore</code> with optional iCloud Key-Value sync, keyboard shortcuts, VoiceOver labels, and Reduce Motion support</li></ul></section>
+<section class="panel"><h2>Status &amp; role</h2>
+<dl class="kv">
+<dt>Marked as</dt><dd>BonjourScanner</dd>
+<dt>Role</dt><dd>Personal</dd>
+<dt>Visibility</dt><dd>Public</dd>
+<dt>Language</dt><dd>Swift</dd>
+<dt>Tech</dt><dd>Swift 6, SwiftUI, @Observable, Bonjour/mDNS, ARP/OUI, iCloud KV</dd>
+<dt>Activity</dt><dd data-stats-pushed="vernonstinebaker/BonjourScanner" data-stats-date-format="ymd">2026-12-29</dd>
+<dt>Stars / forks</dt><dd data-stats-stars-forks="vernonstinebaker/BonjourScanner">0 / 0</dd>
+</dl></section>
+<section class="panel"><h2>Highlights</h2><p style="color:var(--muted);margin:0">Built on a Foundation- and Observation-only <code>BonjourCore</code> SwiftPM library under Swift 6 strict concurrency with <code>@MainActor @Observable</code> state and zero Combine/ObservableObject usage. Verified with 61 core tests, 7 macOS tests, and 7 iOS tests (Swift Testing), mutation checks, zero Swift compiler warnings, and strict SwiftLint/SwiftFormat checks. All screenshots use built-in synthetic RFC 5737 fixtures.</p></section>
+<p class="note">Public portfolio facts only. No secrets, tokens, or local-environment details.</p>
+</main>
+<footer class="site-footer"><div class="wrap footer-row"><div>
+<div>© 2026 Vernon Stinebaker</div>
+<div>Local source of truth, open where it helps.</div>
+</div><div class="footer-links"><a href="../profile.html">Profile</a><a href="https://github.com/vernonstinebaker" rel="noopener">GitHub</a><a href="https://x.com/vernons" rel="noopener">@vernons</a></div></div></footer>
+<script src="../data/stats.js"></script>
+<script src="../js/stats.js" defer></script>
+<script src="../js/lightbox.js" defer></script></body></html>
