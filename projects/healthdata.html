@@ -26,33 +26,40 @@
 </article>
 <figure class="figure figure-card"><img src="../assets/healthdata-card.svg" alt="HealthData"/></figure>
 <div class="shot-gallery">
-<figure class="figure figure-shot"><a class="shot-link" href="../assets/healthdata-ios-dashboard.png" target="_blank" rel="noopener"><img src="../assets/healthdata-ios-dashboard-sm.jpg" alt="HealthData: empty dashboard on iPhone" width="360" height="782"/></a><figcaption>Dashboard — empty first run</figcaption></figure>
-<figure class="figure figure-shot"><a class="shot-link" href="../assets/healthdata-ios-health-detail.png" target="_blank" rel="noopener"><img src="../assets/healthdata-ios-health-detail-sm.jpg" alt="HealthData: health detail with no readings" width="360" height="782"/></a><figcaption>Health detail — no recent readings</figcaption></figure>
-<figure class="figure figure-shot"><a class="shot-link" href="../assets/healthdata-ios-settings-health-access.png" target="_blank" rel="noopener"><img src="../assets/healthdata-ios-settings-health-access-sm.jpg" alt="HealthData: settings, Health access not requested" width="360" height="782"/></a><figcaption>Settings — Health access not requested</figcaption></figure>
-<figure class="figure figure-shot"><a class="shot-link" href="../assets/healthdata-ios-sync-unpaired.png" target="_blank" rel="noopener"><img src="../assets/healthdata-ios-sync-unpaired-sm.jpg" alt="HealthData: sync, never paired" width="360" height="782"/></a><figcaption>Sync — never paired</figcaption></figure>
+<figure class="figure figure-shot"><a class="shot-link" href="../assets/healthdata-ios-dashboard-dark.jpg" target="_blank" rel="noopener"><img src="../assets/healthdata-ios-dashboard-dark-sm.jpg" alt="HealthData iPhone dashboard in Dark mode with synthetic health data" width="257" height="558"/></a><figcaption>iPhone — Dashboard (Dark, synthetic data)</figcaption></figure>
+<figure class="figure figure-shot"><a class="shot-link" href="../assets/healthdata-ios-dashboard-light.jpg" target="_blank" rel="noopener"><img src="../assets/healthdata-ios-dashboard-light-sm.jpg" alt="HealthData iPhone dashboard in Light mode with synthetic health data" width="257" height="558"/></a><figcaption>iPhone — Dashboard (Light)</figcaption></figure>
+<figure class="figure figure-shot"><a class="shot-link" href="../assets/healthdata-ios-dashboard-empty-dark.jpg" target="_blank" rel="noopener"><img src="../assets/healthdata-ios-dashboard-empty-dark-sm.jpg" alt="HealthData iPhone dashboard empty first-run state in Dark mode" width="257" height="558"/></a><figcaption>iPhone — Empty first run</figcaption></figure>
+<figure class="figure figure-shot"><a class="shot-link" href="../assets/healthdata-mac-dashboard-dark.jpg" target="_blank" rel="noopener"><img src="../assets/healthdata-mac-dashboard-dark-sm.jpg" alt="HealthData Mac dashboard in Dark mode showing recovery, health vitals, workouts, sleep stages, stress, blood pressure, and blood sugar cards" width="380" height="560"/></a><figcaption>Mac — Dashboard (Dark)</figcaption></figure>
+<figure class="figure figure-shot"><a class="shot-link" href="../assets/healthdata-mac-dashboard-light.jpg" target="_blank" rel="noopener"><img src="../assets/healthdata-mac-dashboard-light-sm.jpg" alt="HealthData Mac dashboard in Light mode with synthetic replica data" width="380" height="560"/></a><figcaption>Mac — Dashboard (Light)</figcaption></figure>
+<figure class="figure figure-shot"><a class="shot-link" href="../assets/healthdata-mac-health-detail-dark.jpg" target="_blank" rel="noopener"><img src="../assets/healthdata-mac-health-detail-dark-sm.jpg" alt="HealthData Mac Health detail sheet showing HRV, RHR, respiratory rate, SpO2, and wrist temperature sparklines" width="420" height="383"/></a><figcaption>Mac — Health detail (Dark)</figcaption></figure>
+<figure class="figure figure-shot"><a class="shot-link" href="../assets/healthdata-mac-trends-light.jpg" target="_blank" rel="noopener"><img src="../assets/healthdata-mac-trends-light-sm.jpg" alt="HealthData Mac Trends view showing 30-day heart rate bars" width="460" height="318"/></a><figcaption>Mac — Trends (Light)</figcaption></figure>
+<figure class="figure figure-shot"><a class="shot-link" href="../assets/healthdata-mac-status-light.jpg" target="_blank" rel="noopener"><img src="../assets/healthdata-mac-status-light-sm.jpg" alt="HealthData Mac Status view showing replica summary metrics and import log" width="460" height="318"/></a><figcaption>Mac — Status &amp; import log</figcaption></figure>
+<figure class="figure figure-shot"><a class="shot-link" href="../assets/healthdata-mac-settings-dark.jpg" target="_blank" rel="noopener"><img src="../assets/healthdata-mac-settings-dark-sm.jpg" alt="HealthData Mac Settings view with ingest toggle, masked pairing code, and card toggles" width="460" height="336"/></a><figcaption>Mac — Settings &amp; card toggles</figcaption></figure>
 </div>
-<section class="panel"><h2>Purpose</h2><p style="margin:0;color:var(--muted)">iPhone app reads HealthKit read-only and keeps only a sync cursor; Mac menu bar app stores an encrypted replica and serves MCP over HTTP for local agents.</p></section>
-<section class="panel"><h2>Key features</h2><ul><li>Read-only HealthKit sync cursor on iPhone</li><li>Encrypted Mac replica + MCP HTTP for agents</li><li>No cloud health vendor required</li></ul></section>
+<section class="panel"><h2>Purpose</h2><p style="margin:0;color:var(--muted)">Apple Health strictly on your own devices: the iPhone app reads HealthKit read-only and stores only a sync cursor; the Mac menu bar app holds a Keychain-encrypted replica, renders matching dashboards and trends, and serves read-only MCP over HTTP for local agents. No cloud account, no telemetry, and no HealthKit writes.</p></section>
+<section class="panel"><h2>Key features</h2><ul><li>Read-only HealthKit sync on iPhone with anchor cursor persistence, locked-phone pause/resume, and Siri App Shortcut trigger</li><li>Mac menu bar app with Keychain-encrypted replica storage, sidebar dashboard, Trends, Status/import log, and card toggles</li><li>HTTP MCP server on port <code>5847</code> (<code>/mcp</code>) gated by bearer pairing auth; ingest stays off until explicitly enabled</li><li>Daily-rollup cumulative totals, wellness-focused metrics (Recovery, Sleep, Exertion, Energy, Workouts, Vitals, Stress, Blood Pressure, Blood Sugar), and zero HealthKit reads on Mac</li><li>Companion iPhone widgets and Apple Watch app + complications sharing Swift 6 core packages</li><li>Adaptive Light and Dark appearances with <code>monospacedDigit()</code> metrics, accessible contrast, and honest empty states</li></ul></section>
 <section class="panel"><h2>Architecture</h2>
-<p style="margin:0 0 .7rem;color:var(--muted)">Two apps in this one project — there is no separate backend repository:</p>
+<p style="margin:0 0 .7rem;color:var(--muted)">One Swift 6 repository containing the shared packages and Apple app targets — no separate backend repo:</p>
 <ul>
-<li>The iPhone app reads HealthKit (read-only) and keeps only a sync cursor.</li>
+<li>The iPhone app reads HealthKit (read-only) and keeps only a sync cursor, streaming new samples in memory.</li>
 <li>The Mac menu bar app stores an encrypted replica and serves MCP over HTTP for local agents.</li>
+<li>Widgets and Apple Watch targets reuse the same SwiftUI cards and domain calculations.</li>
 </ul>
 </section>
 
 <section class="panel"><h2>Status &amp; role</h2>
+<p style="margin:0 0 .75rem;color:var(--muted)">Modernized December 2026 — Swift 6 strict concurrency, iOS/macOS/watchOS 27, MIT licensed, local-only.</p>
 <dl class="kv">
 <dt>Marked as</dt><dd>HealthData</dd>
 <dt>Role</dt><dd>Personal</dd>
 <dt>Visibility</dt><dd>Public</dd>
 <dt>Language</dt><dd>Swift</dd>
-<dt>Tech</dt><dd>Swift, HealthKit, MCP, macOS, iOS</dd>
-<dt>Activity</dt><dd data-stats-pushed="vernonstinebaker/HealthData" data-stats-date-format="ymd">2026-12-06</dd>
+<dt>Tech</dt><dd>Swift 6, SwiftUI, HealthKit, MCP, macOS, iOS, watchOS</dd>
+<dt>Activity</dt><dd data-stats-pushed="vernonstinebaker/HealthData" data-stats-date-format="ymd">2026-12-29</dd>
 <dt>Stars / forks</dt><dd data-stats-stars-forks="vernonstinebaker/HealthData">0 / 0</dd>
 </dl></section>
-<section class="panel"><h2>Highlights</h2><p style="color:var(--muted);margin:0">See repository history for details.</p></section>
-<p class="note">Public portfolio facts only. No secrets, tokens, or local-environment details.</p>
+<section class="panel"><h2>Highlights</h2><ul><li>Swift 6 strict concurrency with <code>@MainActor @Observable</code> state (zero <code>ObservableObject</code>, Combine, or XCTest), zero compiler warnings in Release builds across macOS, iOS Simulator, and watchOS Simulator</li><li>Passing Swift Testing suites across packages and apps: 432/432 SwiftPM tests (1 intentional <code>withKnownIssue</code> for 10 roadmap catalog items), 68/68 Mac unit tests, and 156/156 iOS Simulator unit tests</li><li>Strict fleet hygiene: <code>swiftlint --strict</code> (0 violations across 457 files), <code>swiftformat --lint .</code> (0 diffs across 459 files), externalized signing config, and deterministic git-date bundle stamping across all 5 app and extension targets</li><li>Five synthetic-fixture QA and polish rounds across iPhone Simulator and Mac: refined speedometer gauges, proportional blood-pressure axis ticks, adaptive sleep-stage colors, Mac card ordering, Settings feedback, and empty-state guidance</li></ul></section>
+<p class="note">Public portfolio facts only. Screenshots use synthetic sample data. No secrets, tokens, or local-environment details.</p>
 </main>
 <footer class="site-footer"><div class="wrap footer-row"><div>
 <div>© 2026 Vernon Stinebaker</div>
