@@ -234,6 +234,13 @@ window.PORTFOLIO_STATS = {
       "html_url": "https://github.com/vernonstinebaker/mempalace",
       "private": false
     },
+    "vernonstinebaker/netscan": {
+      "stars": 0,
+      "forks": 0,
+      "pushed_at": "2026-12-29T12:16:57Z",
+      "html_url": "https://github.com/vernonstinebaker/netscan",
+      "private": false
+    },
     "vernonstinebaker/vikunja-mcp": {
       "stars": 0,
       "forks": 0,
