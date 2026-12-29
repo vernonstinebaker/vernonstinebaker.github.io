@@ -21,31 +21,35 @@
 <div class="crumb"><a href="../index.html">Portfolio</a> / HabitPlus</div>
 <span class="badge ">Personal</span>
 <h1>HabitPlus</h1>
-<p class="detail-lead">Habit tracker — once/multi-per-day habits, streaks, calendar and yearly overview.</p>
+<p class="detail-lead">Native iOS &amp; iPadOS habit tracker with Swift 6 strict concurrency, SwiftData persistence, weekday scheduling, streaks, yearly heatmap, completion notes, local reminders, and JSON/CSV export.</p>
 <div class="detail-actions"><a class="btn btn-primary" href="https://github.com/vernonstinebaker/HabitPlus" rel="noopener">GitHub</a><a class="btn btn-ghost" href="../index.html">← All projects</a></div>
 </article>
 <figure class="figure figure-card"><img src="../assets/habitplus-card.svg" alt="HabitPlus"/></figure>
 <div class="shot-gallery">
-<figure class="figure figure-shot"><a class="shot-link" href="../assets/habitplus-iphone.jpg" target="_blank" rel="noopener"><img src="../assets/habitplus-iphone-sm.jpg" alt="HabitPlus: Empty Habits screen on iPhone Simulator" width="360" height="782"/></a><figcaption>Empty Habits screen (first-run)</figcaption></figure>
-<figure class="figure figure-shot"><a class="shot-link" href="../assets/habitplus-calendar-iphone.jpg" target="_blank" rel="noopener"><img src="../assets/habitplus-calendar-iphone-sm.jpg" alt="HabitPlus: Empty Calendar" width="360" height="782"/></a><figcaption>Calendar — no habits for the day</figcaption></figure>
-<figure class="figure figure-shot"><a class="shot-link" href="../assets/habitplus-ipad-habits.png" target="_blank" rel="noopener"><img src="../assets/habitplus-ipad-habits-sm.jpg" alt="HabitPlus: Habits tab on iPad, first run" width="360" height="480"/></a><figcaption>iPad — Habits, first run</figcaption></figure>
+<figure class="figure figure-shot"><a class="shot-link" href="../assets/habitplus-habits-light.jpg" target="_blank" rel="noopener"><img src="../assets/habitplus-habits-light-sm.jpg" alt="HabitPlus: Habits screen in Light mode with daily progress card and synthetic sample habits" width="257" height="560"/></a><figcaption>Today — Light mode (synthetic sample data)</figcaption></figure>
+<figure class="figure figure-shot"><a class="shot-link" href="../assets/habitplus-habits-dark.jpg" target="_blank" rel="noopener"><img src="../assets/habitplus-habits-dark-sm.jpg" alt="HabitPlus: Habits screen in Dark mode with adaptive glass surfaces" width="257" height="560"/></a><figcaption>Today — Dark mode</figcaption></figure>
+<figure class="figure figure-shot"><a class="shot-link" href="../assets/habitplus-calendar-dark.jpg" target="_blank" rel="noopener"><img src="../assets/habitplus-calendar-dark-sm.jpg" alt="HabitPlus: Monday-first calendar view with selected day habits in Dark mode" width="257" height="560"/></a><figcaption>Calendar — Monday-first view</figcaption></figure>
+<figure class="figure figure-shot"><a class="shot-link" href="../assets/habitplus-overview-light.jpg" target="_blank" rel="noopener"><img src="../assets/habitplus-overview-light-sm.jpg" alt="HabitPlus: 12-month yearly heatmap overview with streak stats" width="257" height="560"/></a><figcaption>Yearly 12-month heatmap</figcaption></figure>
+<figure class="figure figure-shot"><a class="shot-link" href="../assets/habitplus-month-detail-dark.jpg" target="_blank" rel="noopener"><img src="../assets/habitplus-month-detail-dark-sm.jpg" alt="HabitPlus: Month detail stats, grid, and completion notes in Dark mode" width="257" height="560"/></a><figcaption>Month detail &amp; completion notes</figcaption></figure>
+<figure class="figure figure-shot"><a class="shot-link" href="../assets/habitplus-settings-dark.jpg" target="_blank" rel="noopener"><img src="../assets/habitplus-settings-dark-sm.jpg" alt="HabitPlus: Settings screen with theme, first day of week, archived habits, reminders, export, and version metadata" width="257" height="560"/></a><figcaption>Settings &amp; About</figcaption></figure>
+<figure class="figure figure-shot"><a class="shot-link" href="../assets/habitplus-ipad-overview-light.jpg" target="_blank" rel="noopener"><img src="../assets/habitplus-ipad-overview-light-sm.jpg" alt="HabitPlus: Yearly 12-month overview on iPad Pro 13-inch Simulator" width="420" height="560"/></a><figcaption>iPad Pro 13-inch — Yearly overview</figcaption></figure>
 </div>
-<section class="panel"><h2>Purpose</h2><p style="margin:0;color:var(--muted)">SwiftUI habit app with CRUD, once-per-day and multi-per-day types, specific-day scheduling, streak calculation, calendar/yearly overview, notes on completions, and polished glass UI. App Store checklist documents v0.5.0 feature set and remaining launch work.</p></section>
-<section class="panel"><h2>Key features</h2><ul><li>Once-per-day and multi-per-day habits with day filters</li><li>Streak calculation and calendar / yearly overview</li><li>Swipe edit/delete; unit + UI tests</li></ul></section>
+<section class="panel"><h2>Purpose</h2><p style="margin:0;color:var(--muted)">A calm, on-device SwiftUI habit tracker for iPhone and iPad. Designed around adaptive green-to-teal surfaces matched to the app icon, supporting once-per-day and multi-per-day routines, flexible weekday schedules, completion notes, archiving without losing history, local daily reminders, and portable JSON/CSV exports.</p></section>
+<section class="panel"><h2>Key features</h2><ul><li>Once-per-day toggles and multi-per-day counters with haptic feedback and adaptive color contrast</li><li>Custom weekday scheduling with streak math that skips unscheduled days and resets on missed scheduled days</li><li>Interactive calendar honoring System, Sunday, or Monday first day of week, plus long-press habit creation</li><li>12-month yearly heatmap and monthly detail view with elapsed-day success rate and chronological completion notes</li><li>Archive/unarchive preserving full history, history-aware delete confirmation, and duplicate-name validation</li><li>Daily reminder scheduling via <code>UserNotifications</code>, plus JSON/CSV export and appearance preferences</li><li>Accessibility and motion care: VoiceOver labels/values, <code>monospacedDigit()</code> metrics, Reduce Motion, and midnight rollover refresh</li></ul></section>
 
 <section class="panel"><h2>Status &amp; role</h2>
-<p style="margin:0 0 .75rem;color:var(--muted)">activity 2026-09-18.</p>
+<p style="margin:0 0 .75rem;color:var(--muted)">Modernized December 2026 — Swift 6 strict concurrency, iOS 26+, MIT licensed, on-device only.</p>
 <dl class="kv">
 <dt>Marked as</dt><dd>HabitPlus</dd>
 <dt>Role</dt><dd>Personal</dd>
 <dt>Visibility</dt><dd>Public</dd>
 <dt>Language</dt><dd>Swift</dd>
-<dt>Tech</dt><dd>Swift, SwiftUI, habits</dd>
-<dt>Activity</dt><dd data-stats-pushed="vernonstinebaker/HabitPlus" data-stats-date-format="ymd">2026-12-05</dd>
+<dt>Tech</dt><dd>Swift 6, SwiftUI, SwiftData, @Observable, Swift Testing</dd>
+<dt>Activity</dt><dd data-stats-pushed="vernonstinebaker/HabitPlus" data-stats-date-format="ymd">2026-12-29</dd>
 <dt>Stars / forks</dt><dd data-stats-stars-forks="vernonstinebaker/HabitPlus">1 / 0</dd>
 </dl></section>
-<section class="panel"><h2>Highlights</h2><p style="color:var(--muted);margin:0">See repository history for details.</p></section>
-<p class="note">Public portfolio facts only. No secrets, tokens, or local-environment details.</p>
+<section class="panel"><h2>Highlights</h2><ul><li>Migrated to Swift 6 strict concurrency, <code>@MainActor @Observable</code> state (including <code>NotificationManager</code> with an injectable protocol seam), and zero compiler warnings in Release builds</li><li>Migrated all 21 unit test files to Swift Testing (91 tests passing, 4/4 mutation checks caught on critical streak, completion, duplicate-name, and calendar-offset invariants)</li><li>Fixed real correctness bugs surfaced by TDD: multi-per-day over-target completion, month/year end-day timestamp boundaries, <code>Calendar(identifier: .gregorian)</code> empty-locale month formatting, and sRGB hex rounding</li><li>Five synthetic-fixture QA rounds across iPhone Light/Dark, empty/archived states, and iPad Pro 13-inch layouts, with strict <code>swiftlint</code> (0 violations) and <code>swiftformat</code> (0 diffs)</li></ul></section>
+<p class="note">Public portfolio facts only. Screenshots use synthetic sample data. No secrets, tokens, or local-environment details.</p>
 </main>
 <footer class="site-footer"><div class="wrap footer-row"><div>
 <div>© 2026 Vernon Stinebaker</div>
