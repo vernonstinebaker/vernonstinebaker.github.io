@@ -90,7 +90,7 @@ window.PORTFOLIO_STATS = {
     "vernonstinebaker/KnowYour": {
       "stars": 1,
       "forks": 0,
-      "pushed_at": "2026-12-06T12:56:11Z",
+      "pushed_at": "2026-12-29T13:10:39Z",
       "html_url": "https://github.com/vernonstinebaker/KnowYour",
       "private": false
     },
