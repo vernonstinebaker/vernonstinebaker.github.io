@@ -21,32 +21,32 @@
 <div class="crumb"><a href="../index.html">Portfolio</a> / UnifiedScanner</div>
 <span class="badge ">Personal</span>
 <h1>UnifiedScanner</h1>
-<p class="detail-lead">SwiftUI network discovery — Bonjour, ping, ARP, port/HTTP fingerprints.</p>
+<p class="detail-lead">A native SwiftUI network discovery app for macOS, iOS, and iPadOS built with Swift 6 and @Observable — combining Bonjour/mDNS, macOS ARP, iOS ICMP ping, configurable TCP port tiers, HTTP/SSH fingerprinting, and deterministic JSON export.</p>
 <div class="detail-actions"><a class="btn btn-primary" href="https://github.com/vernonstinebaker/UnifiedScanner" rel="noopener">GitHub</a><a class="btn btn-ghost" href="../index.html">← All projects</a></div>
 </article>
 <figure class="figure figure-card"><img src="../assets/unifiedscanner-card.svg" alt="UnifiedScanner"/></figure>
 <div class="shot-gallery">
-<figure class="figure figure-shot"><a class="shot-link" href="../assets/unifiedscanner-main.png" target="_blank" rel="noopener"><img src="../assets/unifiedscanner-main-sm.jpg" alt="UnifiedScanner: main scan view" width="360" height="782"/></a><figcaption>Scan overview</figcaption></figure>
-<figure class="figure figure-shot"><a class="shot-link" href="../assets/unifiedscanner-detail.png" target="_blank" rel="noopener"><img src="../assets/unifiedscanner-detail-sm.jpg" alt="UnifiedScanner: device detail" width="360" height="782"/></a><figcaption>Device detail</figcaption></figure>
-<figure class="figure figure-shot"><a class="shot-link" href="../assets/unifiedscanner-detail-ports.png" target="_blank" rel="noopener"><img src="../assets/unifiedscanner-detail-ports-sm.jpg" alt="UnifiedScanner: services, open ports and fingerprints" width="360" height="782"/></a><figcaption>Services, open ports and fingerprints</figcaption></figure>
-<figure class="figure figure-shot"><a class="shot-link" href="../assets/unifiedscanner-settings.png" target="_blank" rel="noopener"><img src="../assets/unifiedscanner-settings-sm.jpg" alt="UnifiedScanner: settings" width="360" height="782"/></a><figcaption>Settings</figcaption></figure>
-<figure class="figure figure-shot"><a class="shot-link" href="../assets/unifiedscanner-ipad-split-landscape.png" target="_blank" rel="noopener"><img src="../assets/unifiedscanner-ipad-split-landscape-sm.jpg" alt="UnifiedScanner: iPad split view in landscape" width="560" height="420"/></a><figcaption>iPad — split view, landscape</figcaption></figure>
+<figure class="figure figure-shot"><a class="shot-link" href="../assets/unifiedscanner-macos-dark.jpg" target="_blank" rel="noopener"><img src="../assets/unifiedscanner-macos-dark-sm.jpg" alt="UnifiedScanner on macOS (Dark): split view with synthetic RFC 5737 devices and detail inspector" width="480" height="309"/></a><figcaption>macOS — Dark</figcaption></figure>
+<figure class="figure figure-shot"><a class="shot-link" href="../assets/unifiedscanner-macos-light.jpg" target="_blank" rel="noopener"><img src="../assets/unifiedscanner-macos-light-sm.jpg" alt="UnifiedScanner on macOS (Light): split view with teal accents, search, and device filter pills" width="480" height="309"/></a><figcaption>macOS — Light</figcaption></figure>
+<figure class="figure figure-shot"><a class="shot-link" href="../assets/unifiedscanner-settings-discovery.jpg" target="_blank" rel="noopener"><img src="../assets/unifiedscanner-settings-discovery-sm.jpg" alt="UnifiedScanner Discovery settings on macOS showing probe timeout and editable TCP port tiers" width="480" height="338"/></a><figcaption>Discovery &amp; Port Tiers</figcaption></figure>
+<figure class="figure figure-shot"><a class="shot-link" href="../assets/unifiedscanner-settings-about.jpg" target="_blank" rel="noopener"><img src="../assets/unifiedscanner-settings-about-sm.jpg" alt="UnifiedScanner About view on macOS with custom radar app icon and version stamp" width="480" height="338"/></a><figcaption>Settings &amp; About</figcaption></figure>
+<figure class="figure figure-shot"><a class="shot-link" href="../assets/unifiedscanner-ipad-dark.jpg" target="_blank" rel="noopener"><img src="../assets/unifiedscanner-ipad-dark-sm.jpg" alt="UnifiedScanner on iPadOS (Dark): split view showing devices, open ports, and HTTP fingerprints" width="360" height="480"/></a><figcaption>iPadOS — Split View</figcaption></figure>
+<figure class="figure figure-shot"><a class="shot-link" href="../assets/unifiedscanner-ios-dark.jpg" target="_blank" rel="noopener"><img src="../assets/unifiedscanner-ios-dark-sm.jpg" alt="UnifiedScanner on iOS (Dark): compact device list with synthetic fixtures and summary footer" width="220" height="478"/></a><figcaption>iOS — Compact List</figcaption></figure>
 </div>
-<section class="panel"><h2>Purpose</h2><p style="margin:0;color:var(--muted)">Unifies BonjourScanner and netscan prototypes into one modern discovery experience with a canonical device model and classification pipeline.</p></section>
-<section class="panel"><h2>Key features</h2><ul><li>Multi-source discovery and deterministic merging</li><li>Classification pipeline + dashboard view models</li><li></li></ul></section>
+<section class="panel"><h2>Purpose</h2><p style="margin:0;color:var(--muted)">Unifies the strongest ideas from the legacy BonjourScanner and netscan prototypes into a single local-first network discovery app with a canonical device model, explainable classification pipeline, adaptive Light &amp; Dark interface, and deterministic offline demo fixtures.</p></section>
+<section class="panel"><h2>Key features</h2><ul><li>Canonical device model normalizing IPv4/IPv6 addresses, MAC addresses, Bonjour services, open TCP ports, vendor/model hints, and fingerprints</li><li>Multi-source discovery via <code>DiscoveryCoordinator</code> and <code>DeviceMutationBus</code>: Bonjour/mDNS browse &amp; resolve, sandbox-safe macOS <code>NET_RT_DUMP</code> ARP inspection, and iOS/iPadOS ICMP ping via SimplePingKit</li><li>Configurable TCP port tiers (add, edit, toggle, delete), probe timeout (0.5–5.0 s), HTTP/TLS header and certificate fingerprinting, and SSH host-key capture</li><li>Deterministic rule-based classification pipeline combining strategy rules, Apple model identifiers, and bundled OUI vendor prefixes with confidence indicators</li><li>Search, filter pills, numeric IP sorting, custom device renaming, copyable identifiers with confirmation feedback, and sorted ISO-8601 JSON snapshot export</li><li>Adaptive Light &amp; Dark SwiftUI design with tabular numerals, Reduce Motion support, VoiceOver labels, keyboard shortcuts (<code>⌘R</code> / <code>⌘B</code> / <code>⌘E</code> / <code>⌘,</code>), and dedicated empty and offline states</li><li>Local-first persistence via UserDefaults and iCloud Key-Value Store plus sidebar-driven macOS Settings displaying live build version, build number, and commit hash</li></ul></section>
 
 <section class="panel"><h2>Status &amp; role</h2>
-<p style="margin:0 0 .75rem;color:var(--muted)">Activity 2026-09-18.</p>
 <dl class="kv">
 <dt>Marked as</dt><dd>UnifiedScanner</dd>
 <dt>Role</dt><dd>Personal</dd>
 <dt>Visibility</dt><dd>Public</dd>
 <dt>Language</dt><dd>Swift</dd>
-<dt>Tech</dt><dd>Swift, SwiftUI, Bonjour, networking</dd>
-<dt>Activity</dt><dd data-stats-pushed="vernonstinebaker/UnifiedScanner" data-stats-date-format="ymd">2026-12-05</dd>
+<dt>Tech</dt><dd>Swift 6, SwiftUI, @Observable, Bonjour/mDNS, ARP, ICMP, TCP/HTTP/SSH</dd>
+<dt>Activity</dt><dd data-stats-pushed="vernonstinebaker/UnifiedScanner" data-stats-date-format="ymd">2026-12-29</dd>
 <dt>Stars / forks</dt><dd data-stats-stars-forks="vernonstinebaker/UnifiedScanner">0 / 0</dd>
 </dl></section>
-<section class="panel"><h2>Highlights</h2><p style="color:var(--muted);margin:0">See repository history for details.</p></section>
+<section class="panel"><h2>Highlights</h2><p style="color:var(--muted);margin:0">Modernized to Swift 6 strict concurrency with <code>@MainActor @Observable</code> state (zero Combine or ObservableObject), a custom radar-constellation app icon, and strict SwiftLint/SwiftFormat checks (0 issues). Verified across 5 QA and visual-polish rounds with 111 macOS unit tests and 108 iOS Simulator unit tests in 40 Swift Testing suites, mutation checks, 3 iOS UI tests, and zero-warning Release builds for macOS and iOS Simulator. All screenshots use built-in synthetic RFC 5737 fixtures.</p></section>
 <p class="note">Public portfolio facts only. No secrets, tokens, or local-environment details.</p>
 </main>
 <footer class="site-footer"><div class="wrap footer-row"><div>
@@ -55,5 +55,4 @@
 </div><div class="footer-links"><a href="../profile.html">Profile</a><a href="https://github.com/vernonstinebaker" rel="noopener">GitHub</a><a href="https://x.com/vernons" rel="noopener">@vernons</a></div></div></footer>
 <script src="../data/stats.js"></script>
 <script src="../js/stats.js" defer></script>
-<script src="../js/lightbox.js" defer></script></body>
-</html>
+<script src="../js/lightbox.js" defer></script></body></html>
