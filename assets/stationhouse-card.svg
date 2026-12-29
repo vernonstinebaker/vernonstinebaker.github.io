@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="Stationhouse — Multi-site read-only SwiftUI device dashboard">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1320"/>
+      <stop offset="55%" stop-color="#11242b"/>
+      <stop offset="100%" stop-color="#0d1b22"/>
+    </linearGradient>
+    <linearGradient id="teal" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#178f85"/>
+      <stop offset="100%" stop-color="#2ec4b6"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="0.78" cy="0.32" r="0.36">
+      <stop offset="0%" stop-color="#2ec4b6" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#2ec4b6" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#bg)"/>
+  <rect width="1200" height="675" fill="url(#halo)"/>
+  <!-- subtle architectural grid -->
+  <g stroke="#ffffff" stroke-opacity="0.04" stroke-width="1">
+    <path d="M0 135H1200M0 270H1200M0 405H1200M0 540H1200M200 0V675M400 0V675M600 0V675M800 0V675M1000 0V675"/>
+  </g>
+  <!-- Left typography -->
+  <g transform="translate(88,190)">
+    <rect x="0" y="0" width="126" height="30" rx="15" fill="#2ec4b6" fill-opacity="0.16" stroke="#2ec4b6" stroke-opacity="0.45"/>
+    <text x="63" y="20" text-anchor="middle" fill="#6fe7dc" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="700" letter-spacing="1.2">SWIFTUI · 2026</text>
+    <text x="0" y="114" fill="#f3f7f6" font-family="Fraunces, Georgia, serif" font-size="78" font-weight="600">Stationhouse</text>
+    <text x="0" y="168" fill="#a8c0bf" font-family="Source Sans 3, system-ui, sans-serif" font-size="26">Read-only-first multi-site device dashboard</text>
+    <text x="0" y="206" fill="#7c9898" font-family="Source Sans 3, system-ui, sans-serif" font-size="22">macOS · iPadOS · iOS · Local AI metadata · Gateway drill-down</text>
+    <g transform="translate(0,250)">
+      <rect x="0" y="0" width="110" height="32" rx="8" fill="#ffffff" fill-opacity="0.08"/>
+      <text x="55" y="21" text-anchor="middle" fill="#dbeae9" font-family="IBM Plex Mono, monospace" font-size="14">Swift 6</text>
+      <rect x="122" y="0" width="132" height="32" rx="8" fill="#ffffff" fill-opacity="0.08"/>
+      <text x="188" y="21" text-anchor="middle" fill="#dbeae9" font-family="IBM Plex Mono, monospace" font-size="14">86 Tests</text>
+      <rect x="266" y="0" width="144" height="32" rx="8" fill="#ffffff" fill-opacity="0.08"/>
+      <text x="338" y="21" text-anchor="middle" fill="#dbeae9" font-family="IBM Plex Mono, monospace" font-size="14">Multi-Site</text>
+    </g>
+  </g>
+  <!-- Right architectural house beacon motif -->
+  <g transform="translate(830,175)">
+    <g fill="none" stroke="#2ec4b6" stroke-linecap="round">
+      <path d="M56 96 A74 74 0 0 1 164 96" stroke-width="6" stroke-opacity="0.45"/>
+      <path d="M30 74 A110 110 0 0 1 190 74" stroke-width="5" stroke-opacity="0.28"/>
+      <path d="M4 52 A146 146 0 0 1 216 52" stroke-width="4" stroke-opacity="0.15"/>
+    </g>
+    <path d="M22 192 L110 120 L198 192 L198 292 Q198 308 182 308 L38 308 Q22 308 22 292 Z" fill="#172d34" fill-opacity="0.9" stroke="#7fe6dc" stroke-opacity="0.35" stroke-width="3"/>
+    <path d="M8 202 L110 119 L212 202" fill="none" stroke="#e4fbf8" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="46" y="212" width="58" height="34" rx="8" fill="#0b151a" fill-opacity="0.72" stroke="#ffffff" stroke-opacity="0.12"/>
+    <circle cx="62" cy="229" r="5" fill="#2ec4b6"/>
+    <rect x="74" y="226" width="20" height="6" rx="3" fill="#9bc2c0" fill-opacity="0.5"/>
+    <rect x="116" y="212" width="58" height="34" rx="8" fill="#0b151a" fill-opacity="0.72" stroke="#ffffff" stroke-opacity="0.12"/>
+    <circle cx="132" cy="229" r="5" fill="#34d399"/>
+    <rect x="144" y="226" width="20" height="6" rx="3" fill="#9bc2c0" fill-opacity="0.5"/>
+    <rect x="46" y="256" width="128" height="32" rx="8" fill="#0b151a" fill-opacity="0.72" stroke="#ffffff" stroke-opacity="0.12"/>
+    <circle cx="62" cy="272" r="5" fill="#f59e0b"/>
+    <rect x="74" y="269" width="84" height="6" rx="3" fill="#9bc2c0" fill-opacity="0.45"/>
+    <circle cx="110" cy="100" r="14" fill="url(#teal)"/>
+    <circle cx="110" cy="100" r="6" fill="#ebfffd"/>
+  </g>
+</svg>

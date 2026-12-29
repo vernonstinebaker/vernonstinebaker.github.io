@@ -20,6 +20,7 @@
     "vernonstinebaker/Reflect",
     "vernonstinebaker/RemoteExecute",
     "vernonstinebaker/SparkESP32-rust",
+    "vernonstinebaker/Stationhouse",
     "vernonstinebaker/SwiftTouch",
     "vernonstinebaker/TelemetryDashboard",
     "vernonstinebaker/UnifiedScanner",
