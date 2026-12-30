@@ -21,6 +21,7 @@
     "vernonstinebaker/PingScanner",
     "vernonstinebaker/Reflect",
     "vernonstinebaker/RemoteExecute",
+    "vernonstinebaker/SimplePingKit",
     "vernonstinebaker/SparkESP32-rust",
     "vernonstinebaker/Stationhouse",
     "vernonstinebaker/SwiftTouch",
