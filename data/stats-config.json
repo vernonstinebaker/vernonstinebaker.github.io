@@ -18,6 +18,7 @@
     "vernonstinebaker/LLMServerPlus",
     "vernonstinebaker/NullClawUI",
     "vernonstinebaker/PiChat",
+    "vernonstinebaker/PingScanner",
     "vernonstinebaker/Reflect",
     "vernonstinebaker/RemoteExecute",
     "vernonstinebaker/SparkESP32-rust",
