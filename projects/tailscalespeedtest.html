@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="description" content="Vernon Stinebaker portfolio — agent infra, MCP servers, apps, and open-source contributions."/>
+<title>TailscaleSpeedTest — Vernon Stinebaker</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"/><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&amp;family=IBM+Plex+Mono:wght@400;500&amp;family=Source+Sans+3:wght@400;600&amp;display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="../css/styles.css"/>
+</head><body><a class="skip" href="#main">Skip to content</a>
+<header class="site-header"><div class="wrap"><div class="nav">
+<a class="brand" href="../index.html"><span class="brand-mark" aria-hidden="true"></span><span class="brand-text">Vernon Stinebaker</span></a>
+<nav class="nav-links" aria-label="Primary">
+<a href="../index.html#infra">Infra</a><a href="../index.html#mcp">MCP</a><a href="../index.html#fleet">Fleet</a>
+<a href="../index.html#apps">Apps</a><a href="../index.html#contrib">Contrib</a>
+<a href="../profile.html">Profile</a>
+<a href="https://github.com/vernonstinebaker" rel="noopener">GitHub</a><a href="https://x.com/vernons" rel="noopener">X</a>
+</nav></div></div></header>
+
+<main id="main" class="wrap">
+<article class="detail-hero">
+<div class="crumb"><a href="../index.html">Portfolio</a> / TailscaleSpeedTest</div>
+<span class="badge ">Personal</span>
+<h1>TailscaleSpeedTest</h1>
+<p class="detail-lead">A native iOS and iPadOS SwiftUI utility for benchmarking Tailscale exit nodes against a fixed external target — comparing download, upload, latency, and stability over time with Swift Charts and RFC 4180 CSV export.</p>
+<div class="detail-actions"><a class="btn btn-primary" href="https://github.com/vernonstinebaker/TailscaleSpeedTest" rel="noopener">GitHub</a><a class="btn btn-ghost" href="../index.html">← All projects</a></div>
+</article>
+<figure class="figure figure-card"><img src="../assets/tailscalespeedtest-card.svg" alt="TailscaleSpeedTest"/></figure>
+<div class="shot-gallery">
+<figure class="figure figure-shot"><a class="shot-link" href="../assets/tailscalespeedtest-iphone-nodes-light.jpg" target="_blank" rel="noopener"><img src="../assets/tailscalespeedtest-iphone-nodes-light-sm.jpg" alt="TailscaleSpeedTest Nodes tab on iOS (Light) showing synthetic API and Manual exit nodes" width="221" height="480"/></a><figcaption>iOS — Nodes (Light)</figcaption></figure>
+<figure class="figure figure-shot"><a class="shot-link" href="../assets/tailscalespeedtest-iphone-nodes-dark.jpg" target="_blank" rel="noopener"><img src="../assets/tailscalespeedtest-iphone-nodes-dark-sm.jpg" alt="TailscaleSpeedTest Nodes tab on iOS (Dark) with WCAG AA teal and amber badges" width="221" height="480"/></a><figcaption>iOS — Nodes (Dark)</figcaption></figure>
+<figure class="figure figure-shot"><a class="shot-link" href="../assets/tailscalespeedtest-iphone-history-light.jpg" target="_blank" rel="noopener"><img src="../assets/tailscalespeedtest-iphone-history-light-sm.jpg" alt="TailscaleSpeedTest History tab on iOS showing compact summary rows with ranges and CV percentages" width="221" height="480"/></a><figcaption>iOS — History (Light)</figcaption></figure>
+<figure class="figure figure-shot"><a class="shot-link" href="../assets/tailscalespeedtest-iphone-charts-light.jpg" target="_blank" rel="noopener"><img src="../assets/tailscalespeedtest-iphone-charts-light-sm.jpg" alt="TailscaleSpeedTest Run Detail on iOS with categorical grouped download and upload Swift Charts bars" width="221" height="480"/></a><figcaption>iOS — Throughput Chart</figcaption></figure>
+<figure class="figure figure-shot"><a class="shot-link" href="../assets/tailscalespeedtest-iphone-latency-dark.jpg" target="_blank" rel="noopener"><img src="../assets/tailscalespeedtest-iphone-latency-dark-sm.jpg" alt="TailscaleSpeedTest latency chart on iOS (Dark) with monotone curve and fading gradient area" width="221" height="480"/></a><figcaption>iOS — Latency Chart</figcaption></figure>
+<figure class="figure figure-shot"><a class="shot-link" href="../assets/tailscalespeedtest-iphone-guided-dark.jpg" target="_blank" rel="noopener"><img src="../assets/tailscalespeedtest-iphone-guided-dark-sm.jpg" alt="TailscaleSpeedTest Guided Benchmark flow on iOS with Copy Name, Copy IP, and Skip actions" width="221" height="480"/></a><figcaption>iOS — Guided Batch</figcaption></figure>
+<figure class="figure figure-shot"><a class="shot-link" href="../assets/tailscalespeedtest-ipad-history-light.jpg" target="_blank" rel="noopener"><img src="../assets/tailscalespeedtest-ipad-history-light-sm.jpg" alt="TailscaleSpeedTest History tab on iPadOS displaying the full 7-column sortable summary grid" width="360" height="480"/></a><figcaption>iPadOS — Summary Grid</figcaption></figure>
+<figure class="figure figure-shot"><a class="shot-link" href="../assets/tailscalespeedtest-ipad-charts-dark.jpg" target="_blank" rel="noopener"><img src="../assets/tailscalespeedtest-ipad-charts-dark-sm.jpg" alt="TailscaleSpeedTest Run Detail on iPadOS (Dark) showing both throughput and latency charts stacked cleanly together" width="360" height="480"/></a><figcaption>iPadOS — Run Charts</figcaption></figure>
+</div>
+<section class="panel"><h2>Purpose</h2><p style="margin:0;color:var(--muted)">Comparing exit-node performance on iPhone and iPad means testing every candidate against the same external target rather than noisy ad-hoc runs. TailscaleSpeedTest combines Tailscale Admin API discovery (with manual node fallback and overrides), streaming throughput and loaded-latency sampling, Shortcuts automation and guided manual batching, persistent SwiftData history, and clear Swift Charts comparisons.</p></section>
+<section class="panel"><h2>Key features</h2><ul><li>API-first exit-node discovery using Keychain-stored OAuth client credentials or API keys, plus full manual node add, edit, search, and delete that survive API refreshes</li><li>Configurable fixed external benchmark target (defaulting to Cloudflare Speed Test) with automatic exclusion of nodes matching the target host, plus an included Hummingbird 2 reference benchmark service</li><li>Guided manual batch flow (step-by-step Copy Name, Copy IP, Retry, and Skip) and Shortcuts URL-scheme automation via <code>RunBenchmarkIntent</code> and <code>AppShortcutsProvider</code></li><li>Responsive SwiftUI interface across iPhone and iPad: compact zero-clip summary rows on narrow screens, full 7-column sortable comparison grid on iPad, and page-sized Settings and Onboarding sheets</li><li>Adaptive Light &amp; Dark palette calibrated for WCAG AA/AAA contrast, tabular numerals, VoiceOver summaries, and Reduce Motion-aware transitions</li><li>Categorical Swift Charts grouped download/upload bar graphs and monotone latency curves with gradient fill</li><li>SwiftData persistence for completed batches, JSON file storage for exit nodes, RFC 4180 CSV export, and stamped <code>YYYY.M.D (YYYYMMDDNN, commit)</code> version info in Settings</li></ul></section>
+<section class="panel"><h2>Status &amp; role</h2>
+<dl class="kv">
+<dt>Marked as</dt><dd>TailscaleSpeedTest</dd>
+<dt>Role</dt><dd>Personal</dd>
+<dt>Visibility</dt><dd>Public</dd>
+<dt>Language</dt><dd>Swift</dd>
+<dt>Tech</dt><dd>Swift 6, SwiftUI, SwiftData, Swift Charts, App Intents, Hummingbird 2</dd>
+<dt>Activity</dt><dd data-stats-pushed="vernonstinebaker/TailscaleSpeedTest" data-stats-date-format="ymd">2026-12-30</dd>
+<dt>Stars / forks</dt><dd data-stats-stars-forks="vernonstinebaker/TailscaleSpeedTest">0 / 0</dd>
+</dl></section>
+<section class="panel"><h2>Highlights</h2><p style="color:var(--muted);margin:0">Built on a Foundation-only <code>TailscaleSpeedTestCore</code> SwiftPM library under Swift 6 strict concurrency with <code>@MainActor @Observable</code> state and zero Combine/ObservableObject usage. Verified with 196 SwiftPM Swift Testing tests (5/5 mutation checks caught), 5 iOS app tests, 8 XCUIAutomation tests across iPhone and iPad Simulators, zero Release compiler warnings, verified code signature, strict SwiftLint/SwiftFormat checks (0/85), and 5 synthetic-fixture QA rounds. Note: iOS/iPadOS requires switching exit nodes via the Tailscale app (Guided mode) or Tailscale’s Shortcut action with the device unlocked; parallel transfer sampling reports loaded latency. All screenshots use synthetic demo fixtures.</p></section>
+<p class="note">Public portfolio facts only. No secrets, tokens, or local-environment details.</p>
+</main>
+<footer class="site-footer"><div class="wrap footer-row"><div>
+<div>© 2026 Vernon Stinebaker</div>
+<div>Local source of truth, open where it helps.</div>
+</div><div class="footer-links"><a href="../profile.html">Profile</a><a href="https://github.com/vernonstinebaker" rel="noopener">GitHub</a><a href="https://x.com/vernons" rel="noopener">@vernons</a></div></div></footer>
+<script src="../data/stats.js"></script>
+<script src="../js/stats.js" defer></script>
+<script src="../js/lightbox.js" defer></script></body></html>

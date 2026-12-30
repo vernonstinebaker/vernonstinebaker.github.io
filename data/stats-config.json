@@ -25,6 +25,7 @@
     "vernonstinebaker/SparkESP32-rust",
     "vernonstinebaker/Stationhouse",
     "vernonstinebaker/SwiftTouch",
+    "vernonstinebaker/TailscaleSpeedTest",
     "vernonstinebaker/TelemetryDashboard",
     "vernonstinebaker/UnifiedScanner",
     "vernonstinebaker/WebhookMux",
