@@ -21,18 +21,24 @@
 <div class="crumb"><a href="../index.html">Portfolio</a> / WebhookMux</div>
 <span class="badge ">Personal</span>
 <h1>WebhookMux</h1>
-<p class="detail-lead">macOS webhook fan-out — launchd listener, Keychain secrets, Ping-friendly routes.</p>
+<p class="detail-lead">macOS webhook fan-out — always-on user-domain launchd listener, Keychain-backed secrets, adaptive Light/Dark SwiftUI settings app.</p>
 <div class="detail-actions"><a class="btn btn-primary" href="https://github.com/vernonstinebaker/WebhookMux" rel="noopener">GitHub</a><a class="btn btn-ghost" href="../index.html">← All projects</a></div>
 </article>
 <figure class="figure figure-card"><img src="../assets/webhookmux-card.svg" alt="WebhookMux"/></figure>
 <div class="shot-gallery">
-<figure class="figure figure-shot"><a class="shot-link" href="../assets/webhookmux-menubar.png" target="_blank" rel="noopener"><img src="../assets/webhookmux-menubar-sm.jpg" alt="WebhookMux: menu bar" width="700" height="33"/></a><figcaption>Menu bar</figcaption></figure>
-<figure class="figure figure-shot"><a class="shot-link" href="../assets/webhookmux-settings.png" target="_blank" rel="noopener"><img src="../assets/webhookmux-settings-sm.jpg" alt="WebhookMux: routes and settings" width="720" height="570"/></a><figcaption>Routes — match inbound webhooks and fan out to destinations</figcaption></figure>
+<figure class="figure figure-shot"><a class="shot-link" href="../assets/webhookmux-routes-light.png" target="_blank" rel="noopener"><img src="../assets/webhookmux-routes-light-sm.jpg" alt="WebhookMux: Routes overview in Light mode" width="480" height="363"/></a><figcaption>Routes overview (Light)</figcaption></figure>
+<figure class="figure figure-shot"><a class="shot-link" href="../assets/webhookmux-routes-dark.png" target="_blank" rel="noopener"><img src="../assets/webhookmux-routes-dark-sm.jpg" alt="WebhookMux: Routes overview in Dark mode (wide window)" width="480" height="317"/></a><figcaption>Routes overview (Dark, wide)</figcaption></figure>
+<figure class="figure figure-shot"><a class="shot-link" href="../assets/webhookmux-route-detail-dark.png" target="_blank" rel="noopener"><img src="../assets/webhookmux-route-detail-dark-sm.jpg" alt="WebhookMux: Route destinations editor" width="480" height="363"/></a><figcaption>Route destinations &amp; toggles</figcaption></figure>
+<figure class="figure figure-shot"><a class="shot-link" href="../assets/webhookmux-destination-detail-dark.png" target="_blank" rel="noopener"><img src="../assets/webhookmux-destination-detail-dark-sm.jpg" alt="WebhookMux: Destination body fields and settings" width="480" height="363"/></a><figcaption>Destination fields &amp; headers</figcaption></figure>
+<figure class="figure figure-shot"><a class="shot-link" href="../assets/webhookmux-secrets-light.png" target="_blank" rel="noopener"><img src="../assets/webhookmux-secrets-light-sm.jpg" alt="WebhookMux: Keychain secrets and default alias checklist" width="480" height="363"/></a><figcaption>Keychain secrets &amp; alias checklist</figcaption></figure>
+<figure class="figure figure-shot"><a class="shot-link" href="../assets/webhookmux-agent-dark.png" target="_blank" rel="noopener"><img src="../assets/webhookmux-agent-dark-sm.jpg" alt="WebhookMux: Listener configuration and redacted delivery log" width="480" height="317"/></a><figcaption>Listener settings &amp; delivery log</figcaption></figure>
+<figure class="figure figure-shot"><a class="shot-link" href="../assets/webhookmux-about-light.png" target="_blank" rel="noopener"><img src="../assets/webhookmux-about-light-sm.jpg" alt="WebhookMux: About pane with version stamp and privacy summary" width="480" height="363"/></a><figcaption>About, version stamp &amp; paths</figcaption></figure>
+<figure class="figure figure-shot"><a class="shot-link" href="../assets/webhookmux-error-unreachable-light.png" target="_blank" rel="noopener"><img src="../assets/webhookmux-error-unreachable-light-sm.jpg" alt="WebhookMux: Unreachable listener warning banner" width="480" height="363"/></a><figcaption>Unreachable-listener status footer</figcaption></figure>
 </div>
-<section class="panel"><h2>Purpose</h2><p style="margin:0;color:var(--muted)">Small macOS app that listens locally for one webhook and fans it out to several destinations. GUI configures; launchd listener runs always-on. Keychain-backed secret aliases.</p></section>
-<section class="panel"><h2>Key features</h2><ul><li>User-domain launchd listener; GUI is configuration-only</li><li>Immediate 202 + concurrent fan-out</li><li>Keychain {{secret:alias}} substitutions</li></ul></section>
+<section class="panel"><h2>Purpose</h2><p style="margin:0;color:var(--muted)">Small, self-contained macOS app that listens locally for one webhook and fans it out to multiple named destinations. Built to expand single-slot webhook senders without cloud relays, accounts, or elevated privileges.</p></section>
+<section class="panel"><h2>Key features</h2><ul><li>Single Swift 6 binary: headless user-domain launchd listener (<code>--listen</code>) plus native SwiftUI configuration app</li><li>Immediate <code>202 Accepted</code> response with concurrent fan-out and bounded backoff retries (429 / 5xx / transport errors)</li><li>Keychain-backed <code>{{secret:alias}}</code> resolution, case-sensitive <code>$VAR</code> substitution, and <code>passthrough</code> / <code>fields</code> / <code>json</code> body modes</li><li>Hardened HTTP/1.1 parser: 64&nbsp;KB header cap, strict <code>Content-Length</code> validation, explicit <code>501</code> rejection of chunked transfer encoding, and serial connection handling</li><li>Owner-only (<code>0600</code>) atomic config and capped 200-entry redacted JSONL delivery log with live search and status badges</li><li>Adaptive Light/Dark glass settings interface with Reduce Motion support, <code>⌘1</code>–<code>⌘4</code> / <code>⌘R</code> shortcuts, and dry-run launchd plist preview</li></ul></section>
 <section class="panel"><h2>Architecture</h2>
-<p style="margin:0;color:var(--muted)">Self-contained on the Mac: a user-domain launchd listener plus a SwiftUI configuration app. No hosted service or account is required.</p>
+<p style="margin:0;color:var(--muted)">Single Xcode macOS target using Swift 6 strict concurrency, <code>@MainActor @Observable</code> UI state, and UI-free <code>Core/</code>, <code>Listener/</code>, and <code>Agent/</code> modules built solely on Apple Foundation, Network, and Security frameworks. Zero external packages, zero Python, and Hardened Runtime enabled.</p>
 </section>
 
 <section class="panel"><h2>Status &amp; role</h2>
@@ -41,12 +47,12 @@
 <dt>Role</dt><dd>Personal</dd>
 <dt>Visibility</dt><dd>Public</dd>
 <dt>Language</dt><dd>Swift</dd>
-<dt>Tech</dt><dd>Swift, SwiftUI, launchd, Keychain</dd>
-<dt>Activity</dt><dd data-stats-pushed="vernonstinebaker/WebhookMux" data-stats-date-format="ymd">2026-12-06</dd>
+<dt>Tech</dt><dd>Swift 6, SwiftUI, Network.framework, launchd, Keychain</dd>
+<dt>Activity</dt><dd data-stats-pushed="vernonstinebaker/WebhookMux" data-stats-date-format="ymd">2026-12-30</dd>
 <dt>Stars / forks</dt><dd data-stats-stars-forks="vernonstinebaker/WebhookMux">0 / 0</dd>
 </dl></section>
-<section class="panel"><h2>Highlights</h2><p style="color:var(--muted);margin:0">See repository history for details.</p></section>
-<p class="note">Public portfolio facts only. No secrets, tokens, or local-environment details.</p>
+<section class="panel"><h2>Highlights</h2><ul><li>79 Swift Testing unit and integration tests across 12 suites (including concurrent loopback sink tests)</li><li>5/5 mutation checks killed on critical invariants (<code>/bin/launchctl</code> resolution, duplicate destinations, chunked rejection, case-sensitive lookup, non-retry on 401)</li><li>Zero compiler warnings on Release build with verified CodeSign seal, Hardened Runtime, and <code>swiftlint --strict</code> / <code>swiftformat --lint</code> (0 violations across 46 files)</li><li>5 visual and functional QA rounds against synthetic fixtures across Light/Dark, compact/wide, empty, and error states</li></ul></section>
+<p class="note">Public portfolio facts only. Screenshots use synthetic fixtures; no secrets, tokens, or local-environment details.</p>
 </main>
 <footer class="site-footer"><div class="wrap footer-row"><div>
 <div>© 2026 Vernon Stinebaker</div>
